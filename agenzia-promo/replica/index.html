@@ -24,7 +24,7 @@
 @font-face{font-family:'Outfit';src:url('assets/fonts/outfit-700.ttf') format('truetype');font-weight:700;font-display:block}
 @font-face{font-family:'Outfit';src:url('assets/fonts/outfit-800.woff2') format('woff2');font-weight:800;font-display:block}
 @font-face{font-family:'Playfair';src:url('assets/fonts/playfair-display-700-italic.woff2') format('woff2');font-weight:700;font-style:italic;font-display:block}
-:root{--panna:#F3E9D6;--cream:#FCF7EE;--ink:#2B2724;--ink2:#6b625a;--oro:#C7A45E;--oroV:#E0B64A;--rosino:#A8636A;--red:#C0392B;--verde:#4E7A52}
+:root{--panna:#F3E9D6;--cream:#FCF7EE;--ink:#2B2724;--ink2:#6b625a;--oro:#C7A45E;--oroV:#E0B64A;--rosino:#780001;--red:#780001;--verde:#4E7A52}
 *{margin:0;padding:0;box-sizing:border-box}
 #root{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:'Outfit',system-ui,sans-serif;color:var(--ink);background:var(--panna)}
 .scene{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 96px;text-align:center;opacity:0}
@@ -77,7 +77,7 @@
 
   <!-- S2 trasforma + sirena -->
   <div class="scene" id="s2">
-    <div class="bg" style="background:radial-gradient(1100px 1000px at 50% 34%, #C98088 0%, #A8636A 58%, #8f535a 100%)"></div>
+    <div class="bg" style="background:radial-gradient(1100px 1000px at 50% 34%, #96191A 0%, #780001 60%, #5c0001 100%)"></div>
     <div class="grid" id="grid2"></div>
     <svg class="obj" id="sirena" style="left:50%;top:170px;transform:translateX(-50%)" width="440" height="609" viewBox="0 0 260 360" fill="none" stroke="#FBF4E6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
       <path d="M130 150 C108 118 74 92 44 74 C28 65 44 44 62 54 C96 72 120 104 130 150 C140 104 164 72 198 54 C216 44 232 65 216 74 C186 92 152 118 130 150 Z" fill="#EFD9A8"/>
@@ -170,11 +170,11 @@
     const bg=even?'radial-gradient(1000px 900px at 50% 40%, #F0D98F 0%, #E0B64A 46%, #CDA235 100%)':'radial-gradient(900px 800px at 50% 42%, #FCF7EE 0%, #F3E9D6 76%)';
     const numCol=even?'#FFFDF6':'#E0B64A';
     const inactive=even?'rgba(43,39,36,.22)':'rgba(43,39,36,.16)';
-    let dots='';for(let d=0;d<5;d++){dots+='<b style="background:'+(d===idx?'#C0392B':inactive)+'"></b>';}
+    let dots='';for(let d=0;d<5;d++){dots+='<b style="background:'+(d===idx?'#780001':inactive)+'"></b>';}
     sc.innerHTML='<div class="bg" style="background:'+bg+'"></div>'+
       '<svg class="pep" style="'+(even?'right:140px;top:300px;transform:rotate(16deg)':'left:140px;top:320px;transform:rotate(-16deg)')+'" width="76" height="114" id="pep'+idx+'"></svg>'+
       '<div class="meth">Il metodo verace</div>'+
-      '<svg class="stepicon" width="104" height="104" viewBox="0 0 24 24" fill="none" stroke="'+(even?'#2B2724':'#A8636A')+'" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">'+ICON[st.ic]+'</svg>'+
+      '<svg class="stepicon" width="104" height="104" viewBox="0 0 24 24" fill="none" stroke="'+(even?'#2B2724':'#780001')+'" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">'+ICON[st.ic]+'</svg>'+
       '<div class="stepnum" style="color:'+numCol+'">'+st.n+'</div>'+
       '<div class="steptitle ink">'+st.t+'</div>'+
       '<div class="stepsub" style="color:'+(even?'#5a4a2a':'#6b625a')+'">'+st.s+'</div>'+
