@@ -46,6 +46,16 @@
 .kiticon svg{height:200px;width:auto}
 .eqicon svg{max-height:580px;width:auto}
 .kitlab{font-weight:600;font-size:34px;color:var(--ink)}
+/* clips */
+.clipsrow{display:flex;gap:26px;margin-top:48px}
+.clipcard{width:224px;aspect-ratio:9/16;border-radius:26px;position:relative;overflow:hidden;box-shadow:0 26px 54px -26px rgba(90,20,10,.55);display:grid;place-items:center}
+.clipcard .pl{width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.clipcard .pl::after{content:"";width:0;height:0;border-left:24px solid #780001;border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:7px}
+.clipcard .tagn{position:absolute;left:16px;bottom:16px;font-weight:700;font-size:24px;color:#fff;opacity:.95}
+/* cta */
+.ctacard{background:#FCF7EE;border-radius:40px;padding:56px 60px;box-shadow:0 30px 70px -26px rgba(0,0,0,.4);display:flex;flex-direction:column;align-items:center;gap:30px}
+.ctabtn{background:var(--bordeaux);color:#fff;font-weight:800;font-size:50px;padding:28px 48px;border-radius:999px;box-shadow:0 20px 46px -18px rgba(120,0,0,.7)}
+.ctah{font-family:'Playfair';font-style:italic;font-weight:700;font-size:44px;color:var(--ink2)}
 /* logo */
 .logo{display:flex;flex-direction:column;align-items:center}
 .logo img{width:540px;height:auto;display:block}
@@ -53,13 +63,20 @@
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="20.6" data-width="1080" data-height="1920">
+<div id="root" data-composition-id="main" data-start="0" data-duration="20.8" data-width="1080" data-height="1920">
 
   <!-- S1 hook -->
   <div class="scene" id="s1">
     <div class="bg" style="background:var(--panna)"></div>
     <div class="eyebrow" id="s1e" style="color:var(--bordeaux)">Content Creation</div>
     <div class="t" id="s1t" style="color:var(--ink)">Luci, camera,<br><span style="color:var(--bordeaux)">azione.</span></div>
+  </div>
+
+  <!-- come da te -->
+  <div class="scene" id="come">
+    <div class="bg" style="background:radial-gradient(1000px 900px at 50% 40%, #96191A 0%, #780001 60%, #5c0001 100%)"></div>
+    <div class="t" id="comet" style="color:var(--cream)">Vengo io<br>da te.</div>
+    <div class="sub" id="comes" style="color:var(--oroV)">con l'attrezzatura pro</div>
   </div>
 
   <!-- KIT anchor: equipment scenes inserted before this -->
@@ -71,30 +88,30 @@
     <div class="kitgrid" id="kitgrid"></div>
   </div>
 
-  <!-- V1 -->
-  <div class="scene" id="v1">
+  <!-- script -->
+  <div class="scene" id="script">
+    <div class="bg" style="background:radial-gradient(1000px 900px at 50% 42%, #F0D98F 0%, #E0B64A 48%, #CDA235 100%)"></div>
+    <div class="eyebrow" style="color:#7a3b10">ogni mese</div>
+    <div class="t" id="scrt" style="color:var(--ink);font-size:150px">20-30 <span style="font-size:96px">script</span></div>
+    <div class="sub" id="scrs" style="color:#5a3a12;font-weight:600">scritti in modo strategico,<br>nel tuo tono di voce</div>
+  </div>
+
+  <!-- clip clienti -->
+  <div class="scene" id="clips">
+    <div class="bg" style="background:radial-gradient(900px 800px at 50% 40%, #FCF7EE 0%, #F3E9D6 80%)"></div>
+    <div class="eyebrow" style="color:var(--bordeaux)">i reel dei clienti</div>
+    <div class="t" id="clt" style="color:var(--ink);font-size:96px">risultati veri.</div>
+    <div class="clipsrow" id="clipsrow"></div>
+  </div>
+
+  <!-- CTA -->
+  <div class="scene" id="cta">
     <div class="bg" style="background:radial-gradient(1000px 900px at 50% 40%, #96191A 0%, #780001 60%, #5c0001 100%)"></div>
-    <div class="t white" id="v1t" style="color:var(--cream)">Tu ci metti<br>la faccia.</div>
-  </div>
-
-  <!-- V2 -->
-  <div class="scene" id="v2">
-    <div class="bg" style="background:radial-gradient(900px 800px at 50% 42%, #FCF7EE 0%, #F3E9D6 78%)"></div>
-    <div class="t" id="v2t" style="color:var(--ink)">Noi lo <span style="color:var(--bordeaux)">script</span>,</div>
-    <div class="sub" id="v2s" style="color:var(--ink2)">nel tuo tono di voce</div>
-  </div>
-
-  <!-- V3 -->
-  <div class="scene" id="v3">
-    <div class="bg" style="background:radial-gradient(1000px 900px at 50% 40%, #96191A 0%, #780001 60%, #5c0001 100%)"></div>
-    <div class="t" id="v3t" style="color:var(--cream)">e tutto<br>il <span style="color:var(--oroV)">montaggio</span>.</div>
-  </div>
-
-  <!-- V4 punchline -->
-  <div class="scene" id="v4">
-    <div class="bg" style="background:radial-gradient(900px 800px at 50% 42%, #FCF7EE 0%, #F3E9D6 78%)"></div>
-    <div class="eyebrow" id="v4e" style="color:var(--bordeaux)">E tu?</div>
-    <div class="t" id="v4t" style="color:var(--ink)">Devi solo<br><span class="obl" style="color:var(--bordeaux);font-size:132px">affidarti.</span></div>
+    <div class="eyebrow" id="ctae" style="color:var(--oroV)">pochi posti al mese</div>
+    <div class="ctacard" id="ctacard">
+      <div class="ctabtn">Prenota la tua giornata</div>
+      <div class="ctah">Scrivimi «CONTENT» nei DM</div>
+    </div>
   </div>
 
   <!-- logo -->
@@ -152,6 +169,12 @@
   kititems.forEach(it=>{const c=document.createElement('div');c.className='kitcell';
     c.innerHTML='<div class="kiticon">'+ICON[it[0]]+'</div><div class="kitlab">'+it[1]+'</div>';kg.appendChild(c);});
 
+  // client reel cards (placeholder — swap with real clips later)
+  const cr=document.getElementById('clipsrow');
+  const cgrads=['linear-gradient(160deg,#9a3b3f,#780001)','linear-gradient(160deg,#E0B64A,#9a6a1a)','linear-gradient(160deg,#C98088,#8f535a)'];
+  const crot=[-5,0,5];
+  for(let i=0;i<3;i++){const c=document.createElement('div');c.className='clipcard';c.style.background=cgrads[i];c.style.transform='rotate('+crot[i]+'deg)';c.innerHTML='<div class="pl"></div>';cr.appendChild(c);}
+
   // procedural fuzzy windscreen (dead-cat) for the mic
   document.querySelectorAll('.furg').forEach(g=>{
     const cx=+g.dataset.cx,cy=+g.dataset.cy,r=+g.dataset.r;let seed=cx+cy*3+7;
@@ -167,43 +190,54 @@
   function scene(id,tin,tout){tl.fromTo('#'+id,{opacity:0},{opacity:1,duration:.28,ease:'power1.out'},tin);if(tout!=null)tl.to('#'+id,{opacity:0,duration:.25,ease:'power2.in'},tout);}
 
   // S1
-  scene('s1',0.2,2.2);
+  scene('s1',0.2,2.0);
   tl.fromTo('#s1e',{opacity:0,y:-14},{opacity:1,y:0,duration:.45},0.35);
   tl.fromTo('#s1t',{opacity:0,y:26},{opacity:1,y:0,duration:.6,ease:'power3.out'},0.55);
 
+  // vengo da te
+  scene('come',2.05,3.75);
+  tl.fromTo('#comet',{opacity:0,y:26},{opacity:1,y:0,duration:.55,ease:'power3.out'},2.2);
+  tl.fromTo('#comes',{opacity:0,y:14},{opacity:1,y:0,duration:.5},2.65);
+
   // equipment
-  const eqT=[2.25,3.65,5.05,6.45];
+  const eqT=[3.8,4.95,6.1,7.25];
   eqT.forEach((t,i)=>{
-    scene('e'+i,t,t+1.4);
-    tl.fromTo('#e'+i+' .eqicon',{opacity:0,y:50,scale:.8},{opacity:1,y:0,scale:1,duration:.55,ease:'back.out(1.7)'},t+0.05);
-    tl.fromTo('#e'+i+' .eqname',{opacity:0,y:18},{opacity:1,y:0,duration:.4},t+0.35);
-    tl.fromTo('#e'+i+' .chip',{opacity:0,scale:.6},{opacity:1,scale:1,duration:.4,ease:'back.out(2)'},t+0.55);
+    scene('e'+i,t,t+1.1);
+    tl.fromTo('#e'+i+' .eqicon',{opacity:0,y:50,scale:.8},{opacity:1,y:0,scale:1,duration:.5,ease:'back.out(1.7)'},t+0.05);
+    tl.fromTo('#e'+i+' .eqname',{opacity:0,y:18},{opacity:1,y:0,duration:.38},t+0.3);
+    tl.fromTo('#e'+i+' .chip',{opacity:0,scale:.6},{opacity:1,scale:1,duration:.38,ease:'back.out(2)'},t+0.5);
   });
 
   // kit
-  scene('kit',7.9,9.7);
-  tl.fromTo('#kit .eyebrow',{opacity:0},{opacity:1,duration:.4},8.0);
-  tl.fromTo('#kitt',{opacity:0,y:20},{opacity:1,y:0,duration:.5,ease:'power3.out'},8.15);
-  tl.fromTo('#kitgrid .kitcell',{opacity:0,scale:.6},{opacity:1,scale:1,duration:.45,stagger:0.12,ease:'back.out(1.7)'},8.35);
+  scene('kit',8.45,10.1);
+  tl.fromTo('#kit .eyebrow',{opacity:0},{opacity:1,duration:.4},8.55);
+  tl.fromTo('#kitt',{opacity:0,y:20},{opacity:1,y:0,duration:.5,ease:'power3.out'},8.7);
+  tl.fromTo('#kitgrid .kitcell',{opacity:0,scale:.6},{opacity:1,scale:1,duration:.42,stagger:0.1,ease:'back.out(1.7)'},8.9);
 
-  // value
-  scene('v1',9.75,11.5);
-  tl.fromTo('#v1t',{opacity:0,y:24},{opacity:1,y:0,duration:.55,ease:'power3.out'},9.9);
-  scene('v2',11.55,13.6);
-  tl.fromTo('#v2t',{opacity:0,y:24},{opacity:1,y:0,duration:.55,ease:'power3.out'},11.7);
-  tl.fromTo('#v2s',{opacity:0,y:14},{opacity:1,y:0,duration:.5},12.1);
-  scene('v3',13.65,15.2);
-  tl.fromTo('#v3t',{opacity:0,y:24},{opacity:1,y:0,duration:.55,ease:'power3.out'},13.8);
-  scene('v4',15.25,17.7);
-  tl.fromTo('#v4e',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},15.4);
-  tl.fromTo('#v4t',{opacity:0,y:24,scale:.96},{opacity:1,y:0,scale:1,duration:.6,ease:'back.out(1.4)'},15.6);
+  // script
+  scene('script',10.15,12.55);
+  tl.fromTo('#script .eyebrow',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},10.3);
+  tl.fromTo('#scrt',{opacity:0,scale:.85},{opacity:1,scale:1,duration:.55,ease:'back.out(1.6)'},10.45);
+  tl.fromTo('#scrs',{opacity:0,y:16},{opacity:1,y:0,duration:.5},10.95);
+
+  // clips clienti
+  scene('clips',12.6,14.95);
+  tl.fromTo('#clips .eyebrow',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},12.75);
+  tl.fromTo('#clt',{opacity:0,y:18},{opacity:1,y:0,duration:.5,ease:'power3.out'},12.9);
+  tl.fromTo('#clipsrow .clipcard',{opacity:0,y:60,scale:.8},{opacity:1,y:0,scale:1,duration:.5,stagger:0.14,ease:'back.out(1.6)'},13.1);
+
+  // cta
+  scene('cta',15.0,17.5);
+  tl.fromTo('#ctae',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},15.2);
+  tl.fromTo('#ctacard',{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.6,ease:'back.out(1.5)'},15.4);
+  tl.fromTo('#cta .ctabtn',{scale:1},{scale:1.05,duration:.6,yoyo:true,repeat:3,ease:'sine.inOut'},16.0);
 
   // logo
-  scene('logo',17.8);
-  tl.fromTo('#logo .logo img',{opacity:0,scale:.82,y:20},{opacity:1,scale:1,y:0,duration:.75,ease:'back.out(1.5)'},18.0);
-  tl.fromTo('#logo .tg',{opacity:0,letterSpacing:'.45em'},{opacity:1,letterSpacing:'.24em',duration:.65,ease:'power2.out'},18.5);
-  tl.fromTo('#pepL',{opacity:0,scale:.4,rotation:-40},{opacity:1,scale:1,rotation:-18,duration:.55,ease:'back.out(1.8)'},18.3);
-  tl.fromTo('#pepR',{opacity:0,scale:.4,rotation:40},{opacity:1,scale:1,rotation:14,duration:.55,ease:'back.out(1.8)'},18.5);
+  scene('logo',17.6);
+  tl.fromTo('#logo .logo img',{opacity:0,scale:.82,y:20},{opacity:1,scale:1,y:0,duration:.75,ease:'back.out(1.5)'},17.8);
+  tl.fromTo('#logo .tg',{opacity:0,letterSpacing:'.45em'},{opacity:1,letterSpacing:'.24em',duration:.65,ease:'power2.out'},18.3);
+  tl.fromTo('#pepL',{opacity:0,scale:.4,rotation:-40},{opacity:1,scale:1,rotation:-18,duration:.55,ease:'back.out(1.8)'},18.1);
+  tl.fromTo('#pepR',{opacity:0,scale:.4,rotation:40},{opacity:1,scale:1,rotation:14,duration:.55,ease:'back.out(1.8)'},18.3);
 
   window.__timelines=window.__timelines||{};
   window.__timelines['main']=tl;
