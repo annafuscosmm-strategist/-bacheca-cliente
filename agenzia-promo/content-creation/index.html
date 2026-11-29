@@ -43,6 +43,8 @@
 .kitgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px 70px;margin:40px 0 10px}
 .kitcell{display:flex;flex-direction:column;align-items:center;gap:16px}
 .kiticon{height:230px;display:flex;align-items:flex-end;justify-content:center}
+.kiticon svg{height:200px;width:auto}
+.eqicon svg{max-height:580px;width:auto}
 .kitlab{font-weight:600;font-size:34px;color:var(--ink)}
 /* logo */
 .logo{display:flex;flex-direction:column;align-items:center}
@@ -116,18 +118,18 @@
      '<path d="M24 18 C21 24 21 34 23 42" stroke="rgba(255,255,255,.5)" stroke-width="2" fill="none" stroke-linecap="round"/>';}
   pep(document.getElementById('pepL'));pep(document.getElementById('pepR'));
 
-  // equipment icons (stroke=currentColor), scaled via width/height
+  // equipment: original realistic illustrations (no brand logos)
   const ICON={
-    iphone:'<svg viewBox="0 0 170 320" width="300" height="565" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><rect x="12" y="10" width="146" height="300" rx="36"/><rect x="26" y="26" width="62" height="62" rx="16"/><circle cx="45" cy="45" r="10" fill="var(--oroV)" stroke="none"/><circle cx="69" cy="45" r="10" fill="var(--oroV)" stroke="none"/><circle cx="45" cy="69" r="10" fill="var(--oroV)" stroke="none"/><circle cx="69" cy="69" r="4.5" fill="currentColor" stroke="none"/></svg>',
-    mic:'<svg viewBox="0 0 120 300" width="150" height="375" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="34" y="16" width="52" height="150" rx="26"/><path d="M44 46h32M44 64h32M44 82h32M44 100h32"/><path d="M26 118a34 34 0 0 0 68 0"/><path d="M60 152v34"/><rect x="40" y="186" width="40" height="96" rx="12"/></svg>',
-    ring:'<svg viewBox="0 0 300 340" width="300" height="385" fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="150" cy="118" r="90" stroke-width="30"/><circle cx="150" cy="118" r="90" stroke="var(--oroV)" stroke-width="30" stroke-dasharray="4 22"/><path d="M150 210v76" stroke-width="7"/><path d="M104 318l46 -34 46 34" stroke-width="7"/></svg>',
-    gimbal:'<svg viewBox="0 0 220 340" width="240" height="370" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="86" y="162" width="48" height="158" rx="22"/><path d="M110 162v-18"/><circle cx="110" cy="128" r="16"/><path d="M110 112v-12 M110 100h-28"/><rect x="46" y="44" width="54" height="92" rx="12" transform="rotate(-8 73 90)"/></svg>'
+    iphone:'<svg viewBox="0 0 180 360" width="282" height="564" fill="none"><defs><linearGradient id="ib" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dcdcd8"/><stop offset=".5" stop-color="#f7f7f4"/><stop offset="1" stop-color="#cfcfca"/></linearGradient></defs><rect x="20" y="12" width="140" height="336" rx="42" fill="url(#ib)" stroke="#c3c3be" stroke-width="2"/><rect x="14" y="108" width="6" height="26" rx="3" fill="#cacac5"/><rect x="14" y="150" width="6" height="42" rx="3" fill="#cacac5"/><rect x="160" y="150" width="6" height="58" rx="3" fill="#cacac5"/><rect x="30" y="24" width="74" height="74" rx="22" fill="#ececea" stroke="#cfcfca" stroke-width="2"/><circle cx="51" cy="45" r="14" fill="#15151a" stroke="#9a9a9a" stroke-width="3.5"/><circle cx="83" cy="45" r="14" fill="#15151a" stroke="#9a9a9a" stroke-width="3.5"/><circle cx="51" cy="77" r="14" fill="#15151a" stroke="#9a9a9a" stroke-width="3.5"/><circle cx="51" cy="45" r="5" fill="#2b3a4a"/><circle cx="83" cy="45" r="5" fill="#2b3a4a"/><circle cx="51" cy="77" r="5" fill="#2b3a4a"/><circle cx="83" cy="73" r="6.5" fill="#dedeDA"/><rect x="78" y="70" width="11" height="11" rx="3" fill="#222"/></svg>',
+    mic:'<svg viewBox="0 0 200 300" width="190" height="285" fill="none"><defs><linearGradient id="mcb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a52"/><stop offset="1" stop-color="#191920"/></linearGradient></defs><rect x="52" y="150" width="96" height="128" rx="26" fill="url(#mcb)"/><rect x="60" y="150" width="80" height="18" rx="9" fill="#33333a"/><rect x="43" y="172" width="12" height="26" rx="5" fill="#2a2a30"/><rect x="43" y="204" width="12" height="20" rx="5" fill="#2a2a30"/><circle cx="100" cy="214" r="12" fill="#2a2a30" stroke="#60606a" stroke-width="2"/><g class="furg" data-cx="100" data-cy="116" data-r="64"></g></svg>',
+    ring:'<svg viewBox="0 0 300 372" width="290" height="360" fill="none"><defs><radialGradient id="pld" cx="42%" cy="36%" r="70%"><stop offset="0" stop-color="#FFFFFF"/><stop offset="60%" stop-color="#FFF6DE"/><stop offset="100%" stop-color="#F0E2B6"/></radialGradient></defs><rect x="84" y="32" width="132" height="108" rx="16" fill="#24242a"/><rect x="95" y="43" width="110" height="86" rx="10" fill="url(#pld)"/><rect x="101" y="49" width="40" height="30" rx="9" fill="#ffffff" opacity=".55"/><rect x="141" y="138" width="20" height="18" rx="4" fill="#24242a"/><rect x="147" y="154" width="8" height="150" fill="#333338"/><rect x="143" y="214" width="16" height="12" rx="3" fill="#55555c"/><path d="M151 300 L112 348 M151 300 L190 348 M151 300 L151 352" stroke="#24242a" stroke-width="8" stroke-linecap="round"/></svg>',
+    gimbal:'<svg viewBox="0 0 240 360" width="228" height="342" fill="none"><defs><linearGradient id="gh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34343a"/><stop offset=".5" stop-color="#70707a"/><stop offset="1" stop-color="#2a2a30"/></linearGradient></defs><rect x="98" y="150" width="46" height="180" rx="22" fill="url(#gh)"/><rect x="98" y="212" width="46" height="15" fill="#C7A45E"/><rect x="114" y="120" width="14" height="36" rx="5" fill="#44444c"/><circle cx="121" cy="112" r="17" fill="#3a3a42" stroke="#70707a" stroke-width="3"/><path d="M121 95 v-9 h-36" stroke="#44444c" stroke-width="11" fill="none" stroke-linecap="round"/><g transform="rotate(-8 92 74)"><rect x="54" y="28" width="62" height="104" rx="13" fill="#5f84d8"/><rect x="60" y="34" width="50" height="84" rx="9" fill="#a7bdec"/><circle cx="101" cy="46" r="7" fill="#2b3a4a"/><circle cx="101" cy="62" r="7" fill="#2b3a4a"/></g></svg>'
   };
   const EQ=[
-    {ic:'iphone',name:'iPhone 16<br>Pro Max',size:88,bg:'cream',fg:'#2B2724'},
-    {ic:'mic',name:'Microfono DJI',size:92,bg:'bordeaux',fg:'#FCF7EE'},
-    {ic:'ring',name:'Ring light',size:100,bg:'gold',fg:'#2B2724'},
-    {ic:'gimbal',name:'Stabilizzatore',size:92,bg:'cream',fg:'#780001'}
+    {ic:'iphone',name:'iPhone 16<br>Pro Max',size:88,bg:'bordeaux',fg:'#FCF7EE'},
+    {ic:'mic',name:'Microfono DJI',size:92,bg:'cream',fg:'#2B2724'},
+    {ic:'ring',name:'Ring light',size:100,bg:'bordeaux',fg:'#FCF7EE'},
+    {ic:'gimbal',name:'Stabilizzatore',size:92,bg:'cream',fg:'#2B2724'}
   ];
   function bgcss(k){return k==='bordeaux'?'radial-gradient(1000px 900px at 50% 40%, #96191A 0%, #780001 60%, #5c0001 100%)':k==='gold'?'radial-gradient(1000px 900px at 50% 42%, #F0D98F 0%, #E0B64A 48%, #CDA235 100%)':'radial-gradient(900px 800px at 50% 42%, #FCF7EE 0%, #F3E9D6 80%)';}
   const root=document.getElementById('root');
@@ -148,8 +150,18 @@
   const kg=document.getElementById('kitgrid');
   const kititems=[['iphone','iPhone 16 Pro Max'],['mic','Microfono DJI'],['ring','Ring light'],['gimbal','Stabilizzatore']];
   kititems.forEach(it=>{const c=document.createElement('div');c.className='kitcell';
-    const ic=ICON[it[0]].replace(/width="\d+" height="\d+"/,'width="150" height="210"');
-    c.innerHTML='<div class="kiticon" style="color:var(--bordeaux)">'+ic+'</div><div class="kitlab">'+it[1]+'</div>';kg.appendChild(c);});
+    c.innerHTML='<div class="kiticon">'+ICON[it[0]]+'</div><div class="kitlab">'+it[1]+'</div>';kg.appendChild(c);});
+
+  // procedural fuzzy windscreen (dead-cat) for the mic
+  document.querySelectorAll('.furg').forEach(g=>{
+    const cx=+g.dataset.cx,cy=+g.dataset.cy,r=+g.dataset.r;let seed=cx+cy*3+7;
+    function rr(){seed=Math.sin(seed*999)*1e4;return seed-Math.floor(seed);}
+    const base=document.createElementNS(NS,'ellipse');base.setAttribute('cx',cx);base.setAttribute('cy',cy);base.setAttribute('rx',(r*0.8).toFixed(1));base.setAttribute('ry',(r*0.74).toFixed(1));base.setAttribute('fill','#bdbdc1');g.appendChild(base);
+    const greys=['#dadade','#d9d9dc','#c6c6ca','#ababb0','#919198','#e5e5e8'];
+    for(let i=0;i<170;i++){const a=(i/170)*Math.PI*2+(rr()-0.5)*0.22;const r0=r*(0.3+rr()*0.28);const r1=r*(0.82+rr()*0.34);
+      const l=document.createElementNS(NS,'line');l.setAttribute('x1',(cx+Math.cos(a)*r0).toFixed(1));l.setAttribute('y1',(cy+Math.sin(a)*r0).toFixed(1));l.setAttribute('x2',(cx+Math.cos(a)*r1).toFixed(1));l.setAttribute('y2',(cy+Math.sin(a)*r1).toFixed(1));
+      l.setAttribute('stroke',greys[Math.floor(rr()*greys.length)]);l.setAttribute('stroke-width',(1.1+rr()*1.5).toFixed(1));l.setAttribute('stroke-linecap','round');g.appendChild(l);}
+  });
 
   const tl=gsap.timeline({paused:true});
   function scene(id,tin,tout){tl.fromTo('#'+id,{opacity:0},{opacity:1,duration:.28,ease:'power1.out'},tin);if(tout!=null)tl.to('#'+id,{opacity:0,duration:.25,ease:'power2.in'},tout);}
