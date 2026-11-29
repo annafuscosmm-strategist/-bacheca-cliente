@@ -83,3 +83,6 @@ agenzia-promo/replica/snapshots/
 # Promo agenzia — Non solo post (verde/bianco): output rigenerabili
 agenzia-promo/non-solo-post/export/
 agenzia-promo/non-solo-post/snapshots/
+# Promo agenzia — Content Creation: output rigenerabili
+agenzia-promo/content-creation/export/
+agenzia-promo/content-creation/snapshots/
