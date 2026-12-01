@@ -1,0 +1,13 @@
+reel/_sorgenti_dl/
+reel/**/export/
+reel/**/work/snow/
+reel/**/work/*.mp4
+reel/**/work/*.png
+reel/**/work/*.jpg
+reel/**/work/*.log
+reel/**/tr/
+reel/**/assets/snow.mov
+*.mp4
+*.mov
+*.wav
+*.log
