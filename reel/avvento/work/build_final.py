@@ -7,7 +7,7 @@ cues=[
  (6.6,8.7,"«Il barattolo\ndell'Avvento»"),
  (8.7,10.4,"Invece del\nclassico calendario,"),
  (10.4,13.2,"Ogni giorno estraiamo\nun bigliettino\nda questo barattolo,"),
- (13.2,17.2,"con un esercizio\ndivertente, ma non troppo,"),
+ (13.2,17.2,"con un esercizio di pilates,\nma non troppo,"),
  (17.2,20.0,"per allenarci insieme."),
  (20.0,24.8,"L'esercizio te lo spiego,\ncosì puoi rifarlo a casa."),
  (24.8,27.8,"Apriamo il barattolo"),
@@ -15,7 +15,7 @@ cues=[
  (30.8,35.0,"Lo shoulder bridge,\ncon una variazione speciale!"),
  (35.0,37.6,"Andiamolo a vedere subito."),
  (37.6,42.5,"Distesi, braccia\nlungo il corpo,\ngambe piegate e parallele."),
- (42.5,45.6,"Inspirando, spingiamo\nle ginocchia in avanti,"),
+ (42.5,45.6,"Espirando, spingiamo\nle ginocchia in avanti,"),
  (45.6,48.4,"spingiamo le braccia\na terra,"),
  (48.4,52.3,"e saliamo\nin posizione di ponte."),
  (52.4,56.0,"Ginocchio, anca e spalla\nsono allineati."),
@@ -47,10 +47,11 @@ cur="t2"
 for i,(s,e,txt) in enumerate(cues):
     fn=f"work/subs/s_{i:02d}.txt"; open(fn,"w",encoding="utf-8").write(txt)
     nxt=f"q{i}"
+    ybot = 560 if (37.6<=s<87.5) else 1120
     F.append(f"[{cur}]drawtext=fontfile={FONT}:textfile={fn}:expansion=none:text_align=C:"
              f"fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:"
              f"shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:"
-             f"x=(w-text_w)/2:y=1120-text_h:enable='between(t,{s},{e})'[{nxt}]")
+             f"x=(w-text_w)/2:y={ybot}-text_h:enable='between(t,{s},{e})'[{nxt}]")
     cur=nxt
 F[-1]=F[-1].rsplit("[",1)[0]+"[outv]"
 open("work/final.txt","w").write(";\n".join(F)+"\n")
