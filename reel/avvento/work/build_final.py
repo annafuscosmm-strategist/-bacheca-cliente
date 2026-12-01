@@ -39,12 +39,15 @@ F=[]
 # grade festivo + vignette (NIENTE neve)
 F.append("[0:v]eq=brightness=0.01:saturation=1.06,colorbalance=rm=0.04:bm=-0.05,vignette=PI/5[base]")
 # titolo solo intro (input 1, loop), badge persistente (input 2, loop)
-F.append("[1:v]format=rgba,fade=t=in:st=0.3:d=0.5:alpha=1,fade=t=out:st=4.5:d=0.6:alpha=1[ttl]")
-F.append("[base][ttl]overlay=0:0:enable='between(t,0.3,5.1)'[t1]")
+F.append("[1:v]format=rgba,fade=t=in:st=7.0:d=0.5:alpha=1,fade=t=out:st=11.4:d=0.6:alpha=1[ttl]")
+F.append("[base][ttl]overlay=0:0:enable='between(t,7.0,12.1)'[t1]")
 F.append("[2:v]format=rgba,fade=t=in:st=0.3:d=0.5:alpha=1[bdg]")
 F.append("[t1][bdg]overlay=0:0[t2]")
-cur="t2"
+F.append("[3:v]format=rgba,fade=t=in:st=88.3:d=0.5:alpha=1[card]")
+F.append("[t2][card]overlay=0:0:enable='between(t,88.3,97)'[t3]")
+cur="t3"
 for i,(s,e,txt) in enumerate(cues):
+    if s>=87.5: continue  # outro nascosto durante la card 'Seguimi qui'
     fn=f"work/subs/s_{i:02d}.txt"; open(fn,"w",encoding="utf-8").write(txt)
     nxt=f"q{i}"
     ybot = 560 if (37.6<=s<87.5) else 1120

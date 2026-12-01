@@ -1,9 +1,11 @@
 [0:v]eq=brightness=0.01:saturation=1.06,colorbalance=rm=0.04:bm=-0.05,vignette=PI/5[base];
-[1:v]format=rgba,fade=t=in:st=0.3:d=0.5:alpha=1,fade=t=out:st=4.5:d=0.6:alpha=1[ttl];
-[base][ttl]overlay=0:0:enable='between(t,0.3,5.1)'[t1];
+[1:v]format=rgba,fade=t=in:st=7.0:d=0.5:alpha=1,fade=t=out:st=11.4:d=0.6:alpha=1[ttl];
+[base][ttl]overlay=0:0:enable='between(t,7.0,12.1)'[t1];
 [2:v]format=rgba,fade=t=in:st=0.3:d=0.5:alpha=1[bdg];
 [t1][bdg]overlay=0:0[t2];
-[t2]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_00.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=1120-text_h:enable='between(t,0.2,4.6)'[q0];
+[3:v]format=rgba,fade=t=in:st=88.3:d=0.5:alpha=1[card];
+[t2][card]overlay=0:0:enable='between(t,88.3,97)'[t3];
+[t3]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_00.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=1120-text_h:enable='between(t,0.2,4.6)'[q0];
 [q0]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_01.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=1120-text_h:enable='between(t,4.7,6.6)'[q1];
 [q1]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_02.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=1120-text_h:enable='between(t,6.6,8.7)'[q2];
 [q2]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_03.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=1120-text_h:enable='between(t,8.7,10.4)'[q3];
@@ -28,9 +30,4 @@
 [q21]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_22.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=560-text_h:enable='between(t,74.5,77.4)'[q22];
 [q22]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_23.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=560-text_h:enable='between(t,77.4,80.3)'[q23];
 [q23]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_24.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=560-text_h:enable='between(t,80.3,83.5)'[q24];
-[q24]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_25.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=560-text_h:enable='between(t,83.5,86.7)'[q25];
-[q25]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_26.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=1120-text_h:enable='between(t,87.5,89.6)'[q26];
-[q26]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_27.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=1120-text_h:enable='between(t,89.6,91.5)'[q27];
-[q27]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_28.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=1120-text_h:enable='between(t,91.5,94.0)'[q28];
-[q28]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_29.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=1120-text_h:enable='between(t,94.0,96.2)'[q29];
-[q29]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_30.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=1120-text_h:enable='between(t,96.2,96.75)'[outv]
+[q24]drawtext=fontfile=fonts/DMSerifDisplay.ttf:textfile=work/subs/s_25.txt:expansion=none:text_align=C:fontcolor=white:fontsize=40:borderw=5:bordercolor=0xa01e1e:shadowcolor=black@0.55:shadowx=2:shadowy=3:line_spacing=8:x=(w-text_w)/2:y=560-text_h:enable='between(t,83.5,86.7)'[outv]
