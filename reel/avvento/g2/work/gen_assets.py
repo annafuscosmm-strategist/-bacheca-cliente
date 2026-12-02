@@ -4,7 +4,7 @@ W,H=1080,1920
 FD="fonts/DMSerifDisplay.ttf"; FG="fonts/GreatVibes.ttf"
 # TITOLO
 img=Image.new("RGBA",(W,H),(0,0,0,0)); d=ImageDraw.Draw(img)
-bx0,by0,bx1,by1=60,225,1020,525
+bx0,by0,bx1,by1=60,810,1020,1110
 d.rounded_rectangle([bx0,by0,bx1,by1],radius=42,fill=(122,31,43,210),outline=(214,178,110,255),width=4)
 f1=ImageFont.truetype(FD,81); f2=ImageFont.truetype(FG,132)
 t1="Il barattolo"; t2="dell'Avvento"

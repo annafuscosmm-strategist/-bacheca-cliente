@@ -1,2 +1,1 @@
-Oggi è il secondo giorno:
-estraiamo un bigliettino
+Oggi è il secondo giorno.

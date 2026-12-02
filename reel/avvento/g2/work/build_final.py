@@ -1,42 +1,53 @@
 import os
 FONT="fonts/DMSerifDisplay.ttf"
-SUBY=1640          # basso, sotto il volto (il volto sta sempre in alto)
-# (start,end,testo\n) tempi SORGENTE (nessun taglio)
+SUBY=1640
 cues=[
- (0.0,2.4,"Ciao e benvenuta\nnella mia rubrica:"),
- (2.4,4.2,"«Il barattolo dell'Avvento»"),
- (4.2,7.0,"Oggi è il secondo giorno:\nestraiamo un bigliettino"),
- (7.0,10.9,"con un esercizio di pilates,\nma non troppo."),
- (11.0,15.4,"Può essere per la schiena,\nper tonificare,"),
- (15.5,18.0,"o anche per la respirazione:"),
- (18.0,20.8,"un esercizio che ti svolta\nla giornata."),
+ (0.0,2.3,"Ciao e benvenuta\nall'interno della mia rubrica:"),
+ (2.3,4.2,"il barattolo dell'Avvento."),
+ (4.2,6.5,"Oggi è il secondo giorno."),
+ (6.5,8.7,"Andiamo a estrarre\nun bigliettino"),
+ (8.7,10.9,"che contiene un esercizio\ndi pilates, ma non troppo."),
+ (11.0,13.3,"Che può essere\nper la tua schiena,"),
+ (13.3,15.4,"che può essere\nper tonificare,"),
+ (15.5,18.0,"un esercizio anche\nper la respirazione."),
+ (18.0,20.8,"Insomma, un esercizio\nche ti svolta la giornata."),
  (20.8,23.5,"Vediamo cosa c'è\nnel nostro barattolo."),
  (27.8,29.3,"Oh, ragazzi!"),
- (29.3,35.5,"Affondi in torsione:\nper i glutei e per le gambe."),
+ (29.3,32.0,"Affondi in torsione!"),
+ (32.0,35.5,"Esercizio per i glutei,\nma anche per le gambe."),
  (35.8,38.3,"Gli affondi in torsione\nsono finissimi."),
- (38.3,43.0,"Li uso soprattutto negli\nallenamenti per il lipedema."),
- (43.0,45.0,"Ma perché? Per la torsione."),
- (45.0,47.0,"Facciamo l'esercizio insieme."),
- (47.0,50.6,"Affondo in torsione."),
- (50.6,56.2,"Porto avanti la gamba destra,\ndietro la sinistra,"),
- (56.2,58.7,"e affondo tra le due gambe."),
- (58.7,60.3,"Cosa significa?"),
- (60.3,67.2,"Formare due angoli di 90 gradi:\nbusto-coscia, coscia-gamba."),
- (67.2,71.0,"Il piede dietro, tacco su,\nmi raccomando."),
- (71.3,75.7,"Affondo tra le gambe."),
- (75.7,78.0,"Evitiamo questo:"),
- (78.0,82.3,"questo non è un affondo,\nmi fa cadere."),
- (82.3,86.7,"Affondo tra le gambe\ne aggiungo la torsione."),
- (86.7,92.0,"Porto qui le due braccia,\nespiro e torno,"),
- (92.0,97.1,"espiro e torno, ancora,\ne ritorno."),
- (97.1,103.2,"Non deve mai mancare negli\nallenamenti contro la cellulite"),
- (103.2,106.7,"e per il lipedema."),
- (106.7,110.3,"Una condizione che conosco bene,\nperché ne sono affetta."),
- (110.3,116.0,"Se questi affondi ti sono piaciuti,\ninseriscili nel tuo workout."),
- (116.0,118.7,"Prova e fammi sapere\ncom'è andata."),
- (118.7,121.5,"E quale difficoltà hai trovato?"),
+ (38.3,42.0,"Io li uso soprattutto negli\nallenamenti per il lipedema."),
+ (42.0,43.0,"Ma perché?"),
+ (43.0,45.0,"Perché si vede nella torsione."),
+ (45.0,47.0,"Andiamo a fare\nl'esercizio insieme."),
+ (47.0,50.6,"Affondo in torsione. Allora:"),
+ (50.6,53.5,"affondo portando avanti\nla gamba destra,"),
+ (53.5,56.2,"teniamo dietro\nla gamba sinistra,"),
+ (56.2,58.7,"e affondiamo\ntra le due gambe."),
+ (58.7,60.3,"Che cosa significa questo?"),
+ (60.3,64.0,"Formare due angoli\ndi 90 gradi:"),
+ (64.0,67.2,"tra busto e coscia,\ncoscia e gamba."),
+ (67.2,71.0,"Il piede dietro,\ntacco su, mi raccomando."),
+ (71.3,75.7,"Quindi affondo, perché io\naffondo tra le gambe."),
+ (75.7,78.0,"Evitiamo questo."),
+ (78.0,80.5,"Questo non è un affondo, ragazzi,"),
+ (80.5,82.3,"anche perché, vedi,\nmi fa cadere."),
+ (82.3,85.0,"Io devo affondare\ntra le due gambe,"),
+ (85.0,86.7,"e ci aggiungo la torsione."),
+ (86.7,90.0,"Porta qui le due braccia,"),
+ (90.0,94.5,"espira, torna, espira,\ntorna, ancora,"),
+ (95.7,97.1,"e ritorno."),
+ (97.1,101.5,"Questo esercizio\nnon può mai mancare"),
+ (101.5,103.2,"negli allenamenti\ncontro la cellulite"),
+ (103.2,106.7,"e negli allenamenti\nper il lipedema."),
+ (106.7,108.8,"Una condizione\nche io conosco bene,"),
+ (108.8,110.3,"perché ne sono affetta."),
+ (110.3,113.5,"E se questi affondini\nti sono piaciuti,"),
+ (113.5,116.0,"inseriscili nel tuo\nworkout di oggi."),
+ (116.0,118.7,"Prova, fammi sapere\ncom'è andata."),
+ (118.7,121.5,"E qual è la difficoltà\nche hai provato?"),
 ]
-CARD_IN=121.5          # card "Seguimi qui" dal sign-off alla fine
+CARD_IN=121.5
 os.makedirs("g2/work/subs",exist_ok=True)
 F=[]
 F.append("[0:v]eq=brightness=0.01:saturation=1.06,colorbalance=rm=0.04:bm=-0.05,vignette=PI/5[base]")
@@ -58,4 +69,4 @@ for i,(s,e,txt) in enumerate(cues):
     cur=nxt
 F[-1]=F[-1].rsplit("[",1)[0]+"[outv]"
 open("g2/work/final.txt","w").write(";\n".join(F)+"\n")
-print(f"{len([c for c in cues if c[0]<CARD_IN])} sottotitoli, card dal {CARD_IN}")
+print(f"{len([c for c in cues if c[0]<CARD_IN])} sottotitoli fedeli")
