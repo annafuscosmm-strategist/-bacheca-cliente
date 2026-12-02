@@ -63,7 +63,7 @@
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="20.8" data-width="1080" data-height="1920">
+<div id="root" data-composition-id="main" data-start="0" data-duration="22.3" data-width="1080" data-height="1920">
 
   <!-- S1 hook -->
   <div class="scene" id="s1">
@@ -104,14 +104,16 @@
     <div class="clipsrow" id="clipsrow"></div>
   </div>
 
-  <!-- CTA -->
+  <!-- CTA seguimi (il micro-video viene sovrapposto sul riquadro #vidcard) -->
   <div class="scene" id="cta">
-    <div class="bg" style="background:radial-gradient(1000px 900px at 50% 40%, #96191A 0%, #780001 60%, #5c0001 100%)"></div>
-    <div class="eyebrow" id="ctae" style="color:var(--oroV)">pochi posti al mese</div>
-    <div class="ctacard" id="ctacard">
-      <div class="ctabtn">Prenota la tua giornata</div>
-      <div class="ctah">Scrivimi «CONTENT» nei DM</div>
+    <div class="bg" style="background:radial-gradient(900px 800px at 50% 40%, #FCF7EE 0%, #F3E9D6 82%)"></div>
+    <div id="ctatop" style="position:absolute;left:0;right:0;top:296px;text-align:center">
+      <div class="eyebrow" style="color:var(--bordeaux)">seguimi qui 👇</div>
+      <div class="t" style="color:var(--bordeaux);font-size:122px">Anna Fusco</div>
+      <div class="sub" style="color:var(--ink2);font-weight:600">Social Media Strategist</div>
     </div>
+    <div id="vidcard" style="position:absolute;left:120px;top:704px;width:840px;height:678px;border-radius:34px;background:#eaDfc8;border:4px solid #fff;box-shadow:0 34px 74px -26px rgba(80,40,10,.55)"></div>
+    <div id="ctahandle" style="position:absolute;left:0;right:0;top:1430px;text-align:center;font-weight:800;font-size:52px;color:var(--oro);letter-spacing:-.01em">@annafusco_strategist</div>
   </div>
 
   <!-- logo -->
@@ -226,18 +228,18 @@
   tl.fromTo('#clt',{opacity:0,y:18},{opacity:1,y:0,duration:.5,ease:'power3.out'},12.9);
   tl.fromTo('#clipsrow .clipcard',{opacity:0,y:60,scale:.8},{opacity:1,y:0,scale:1,duration:.5,stagger:0.14,ease:'back.out(1.6)'},13.1);
 
-  // cta
-  scene('cta',15.0,17.5);
-  tl.fromTo('#ctae',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},15.2);
-  tl.fromTo('#ctacard',{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.6,ease:'back.out(1.5)'},15.4);
-  tl.fromTo('#cta .ctabtn',{scale:1},{scale:1.05,duration:.6,yoyo:true,repeat:3,ease:'sine.inOut'},16.0);
+  // cta seguimi (video overlaid in post over #vidcard)
+  scene('cta',15.0,19.2);
+  tl.fromTo('#ctatop',{opacity:0,y:20},{opacity:1,y:0,duration:.5,ease:'power3.out'},15.2);
+  tl.fromTo('#vidcard',{opacity:0,y:26,scale:.96},{opacity:1,y:0,scale:1,duration:.5,ease:'back.out(1.4)'},15.35);
+  tl.fromTo('#ctahandle',{opacity:0,y:14},{opacity:1,y:0,duration:.45},15.6);
 
   // logo
-  scene('logo',17.6);
-  tl.fromTo('#logo .logo img',{opacity:0,scale:.82,y:20},{opacity:1,scale:1,y:0,duration:.75,ease:'back.out(1.5)'},17.8);
-  tl.fromTo('#logo .tg',{opacity:0,letterSpacing:'.45em'},{opacity:1,letterSpacing:'.24em',duration:.65,ease:'power2.out'},18.3);
-  tl.fromTo('#pepL',{opacity:0,scale:.4,rotation:-40},{opacity:1,scale:1,rotation:-18,duration:.55,ease:'back.out(1.8)'},18.1);
-  tl.fromTo('#pepR',{opacity:0,scale:.4,rotation:40},{opacity:1,scale:1,rotation:14,duration:.55,ease:'back.out(1.8)'},18.3);
+  scene('logo',19.3);
+  tl.fromTo('#logo .logo img',{opacity:0,scale:.82,y:20},{opacity:1,scale:1,y:0,duration:.75,ease:'back.out(1.5)'},19.5);
+  tl.fromTo('#logo .tg',{opacity:0,letterSpacing:'.45em'},{opacity:1,letterSpacing:'.24em',duration:.65,ease:'power2.out'},20.0);
+  tl.fromTo('#pepL',{opacity:0,scale:.4,rotation:-40},{opacity:1,scale:1,rotation:-18,duration:.55,ease:'back.out(1.8)'},19.8);
+  tl.fromTo('#pepR',{opacity:0,scale:.4,rotation:40},{opacity:1,scale:1,rotation:14,duration:.55,ease:'back.out(1.8)'},20.0);
 
   window.__timelines=window.__timelines||{};
   window.__timelines['main']=tl;
