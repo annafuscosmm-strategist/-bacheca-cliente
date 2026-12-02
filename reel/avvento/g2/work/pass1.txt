@@ -1,0 +1,8 @@
+[0:v]trim=0:46.8,setpts=PTS-STARTPTS,eq=brightness=0.012:contrast=1.05:saturation=1.05,colorbalance=rm=0.03:bm=-0.04,split[c1s][c1b];
+[c1b]bilateral=sigmaS=12:sigmaR=0.1[c1bb];
+[c1s][c1bb]blend=all_mode=normal:all_opacity=0.40,eq=brightness=0.01,zoompan=z='min(1.0+0.05*on/1404\,1.05)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[c1];
+[0:v]trim=46.8:110.35,setpts=PTS-STARTPTS,eq=brightness=-0.05:contrast=1.04:saturation=1.05:gamma=0.98,colorbalance=rm=0.05:bm=-0.07[c2];
+[0:v]trim=110.35:127.46,setpts=PTS-STARTPTS,eq=brightness=-0.005:contrast=1.04:saturation=1.06:gamma=1.0,colorbalance=rm=0.04:bm=-0.05,split[c3s][c3b];
+[c3b]bilateral=sigmaS=12:sigmaR=0.1[c3bb];
+[c3s][c3bb]blend=all_mode=normal:all_opacity=0.40,eq=brightness=0.01[c3];
+[c1][c2][c3]concat=n=3:v=1:a=0[v]
