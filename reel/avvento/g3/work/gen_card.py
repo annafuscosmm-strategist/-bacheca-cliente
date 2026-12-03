@@ -11,7 +11,7 @@ im=im.resize((sw,sh),Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=1.6,pe
 rad=30
 mask=Image.new("L",(sw,sh),0); ImageDraw.Draw(mask).rounded_rectangle([0,0,sw,sh],radius=rad,fill=255)
 im.putalpha(mask)
-cx=(W-sw)//2; cy=1195
+cx=(W-sw)//2; cy=360
 sl=Image.new("RGBA",(W,H),(0,0,0,0))
 ImageDraw.Draw(sl).rounded_rectangle([cx-9,cy-9,cx+sw+9,cy+sh+9],radius=rad+9,fill=(0,0,0,150))
 sl=sl.filter(ImageFilter.GaussianBlur(13)); canvas=Image.alpha_composite(canvas,sl)
