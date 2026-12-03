@@ -1,0 +1,5 @@
+[0:v]trim=0:43.6,setpts=PTS-STARTPTS,eq=brightness=0.015:contrast=1.05:saturation=1.05,colorbalance=rm=0.03:bm=-0.04,split[c1s][c1b];
+[c1b]bilateral=sigmaS=12:sigmaR=0.1[c1bb];
+[c1s][c1bb]blend=all_mode=normal:all_opacity=0.40,eq=brightness=0.01,zoompan=z='min(1.0+0.05*on/1308\,1.05)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[c1];
+[0:v]trim=43.6:110.7,setpts=PTS-STARTPTS,eq=brightness=-0.02:contrast=1.04:saturation=1.05,colorbalance=rm=0.04:bm=-0.05[c2];
+[c1][c2]concat=n=2:v=1:a=0[v]
