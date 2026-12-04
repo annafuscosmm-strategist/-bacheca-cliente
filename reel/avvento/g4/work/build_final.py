@@ -27,7 +27,7 @@ cues=[
  (63.4,64.7,"Allungo bene il collo,"),
  (66.4,68.2,"vai, espira."),
  (68.6,73.5,"Questo esercizio si chiama «freccia»\ned è fondamentale per le clienti,"),
- (73.5,78.3,"per far sì che percepiscano\nche parta da dentro."),
+ (73.5,78.3,"per far sì che percepiscano\nche parta dai dischi."),
  (78.5,81.0,"A me piace sempre inserirlo."),
  (81.0,85.0,"Prima di un pull down,\nmi piace come transizione,"),
  (85.0,89.5,"poi un side bend laterale."),
