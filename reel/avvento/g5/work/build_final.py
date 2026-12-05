@@ -1,5 +1,6 @@
 import os
 FONT="fonts/DMSerifDisplay.ttf"; SUBY=1640
+# tempi sulla timeline TAGLIATA (demo spostato di -9.6; tolte 58.8-66.5; fine a 93.3)
 cues=[
  (0.0,2.5,"Ciao, benvenuta\nall'interno della mia rubrica:"),
  (2.5,4.7,"il barattolo dell'Avvento."),
@@ -17,32 +18,16 @@ cues=[
  (51.2,55.2,"Questo esercizio\nle dà tantissimo sollievo."),
  (55.2,57.3,"Ti dirò di più: ti fa bene\nanche se hai la sciatica."),
  (57.4,58.6,"Andiamo a vederlo insieme."),
- (58.8,62.9,"Capisci che ti fa bene anche\nse soffri di lombosciatalgia."),
- (62.9,66.5,"È interessato non solo il nervo\ncrurale, ma anche lo sciatico."),
- (66.6,67.9,"Andiamo a vedere insieme.\nPrendi un tappetino."),
- (68.2,73.5,"Allora, piega la gamba destra\ne porta il piede"),
- (73.5,78.2,"nell'incavo del ginocchio sinistro,\ne cerca di alzare"),
- (78.2,84.0,"il ginocchio sinistro. È l'esercizio\ndell'«anguilla spiaggiata»,"),
- (84.0,88.0,"perché a un certo punto\nfacciamo così,"),
- (88.0,91.4,"perché questo ginocchio,\nte lo ricordi, sta cedendo."),
- (91.4,94.1,"Può essere che il ginocchio\nnon si muova,"),
- (94.6,97.3,"però devo mandare comunque\nlo stimolo."),
- (97.3,100.0,"Anche se il ginocchio\nnon ne vuole sapere,"),
- (100.0,101.8,"ci devo provare a tirare su."),
- (102.0,102.9,"Ok?"),
- (103.1,108.2,"Quindi provo e torno giù,\nporto le braccia dietro"),
- (108.2,110.9,"e tengo il mento a terra,"),
- (110.9,115.0,"e ci riprovo.\nQuindi ci riproviamo."),
- (115.6,117.8,"È più difficile!"),
- (120.9,123.6,"Anche se non ci riesco,\nci devo provare."),
- (123.9,126.4,"Facciamo dall'altra parte."),
- (126.4,128.6,"Quindi piego l'altra gamba."),
- (128.9,133.2,"La fronte, il mento sulle mani.\nLa fronte, il mento."),
- (133.2,135.8,"E provo ad alzare\nla mia gamba,"),
- (135.8,138.3,"il mio ginocchio destro."),
- (139.6,141.3,"Respira e prova."),
- (141.6,145.6,"Porto le mani dietro,\nmento a terra."),
- (146.1,147.5,"E andiamo!"),
+ (58.6,63.9,"Allora, piega la gamba destra\ne porta il piede"),
+ (63.9,68.6,"nell'incavo del ginocchio sinistro,\ne cerca di alzare"),
+ (68.6,74.4,"il ginocchio sinistro. È l'esercizio\ndell'«anguilla spiaggiata»,"),
+ (74.4,78.4,"perché a un certo punto\nfacciamo così,"),
+ (78.4,81.8,"perché questo ginocchio,\nte lo ricordi, sta cedendo."),
+ (81.8,84.5,"Può essere che il ginocchio\nnon si muova,"),
+ (85.0,87.7,"però devo mandare comunque\nlo stimolo."),
+ (87.7,90.4,"Anche se il ginocchio\nnon ne vuole sapere,"),
+ (90.4,92.2,"ci devo provare a tirare su."),
+ (92.4,93.3,"Ok?"),
 ]
 os.makedirs("g5/work/subs",exist_ok=True)
 F=[]
@@ -62,4 +47,4 @@ for i,(s,e,txt) in enumerate(cues):
     cur=nxt
 F[-1]=F[-1].rsplit("[",1)[0]+"[outv]"
 open("g5/work/final.txt","w").write(";\n".join(F)+"\n")
-print(f"{len(cues)} sottotitoli fedeli")
+print(f"{len(cues)} sottotitoli (versione tagliata, fine {cues[-1][1]}s)")

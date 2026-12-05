@@ -13,21 +13,21 @@ def flake(cx,cy,s):
 flake(140,150,26); flake(W-140,150,26)
 ft=ImageFont.truetype(FD,46); t0="Il barattolo dell'Avvento · Giorno 5"
 w0=d.textlength(t0,font=ft); d.text(((W-w0)/2,120),t0,font=ft,fill=GOLD)
-sw=720; im=Image.open(SHOT).convert("RGB"); sh=int(im.height*sw/im.width)
+sw=700; im=Image.open(SHOT).convert("RGB"); sh=int(im.height*sw/im.width)
 im=im.resize((sw,sh),Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=1.6,percent=100,threshold=2)).convert("RGBA")
 rad=28; mask=Image.new("L",(sw,sh),0); ImageDraw.Draw(mask).rounded_rectangle([0,0,sw,sh],radius=rad,fill=255); im.putalpha(mask)
-cx=(W-sw)//2; cy=360
+cx=(W-sw)//2; cy=320
 sl=Image.new("RGBA",(W,H),(0,0,0,0)); ImageDraw.Draw(sl).rounded_rectangle([cx-8,cy-8,cx+sw+8,cy+sh+8],radius=rad+8,fill=(0,0,0,120)); sl=sl.filter(ImageFilter.GaussianBlur(14))
 img=Image.alpha_composite(img.convert("RGBA"),sl).convert("RGB"); d=ImageDraw.Draw(img)
 img.paste(im,(cx,cy),im)
 d.rounded_rectangle([cx-9,cy-9,cx+sw+9,cy+sh+9],radius=rad+9,outline=GOLD,width=5)
 d.rounded_rectangle([cx,cy,cx+sw,cy+sh],radius=rad,outline=(255,255,255),width=3)
-yb=cy+sh+70
+yb=cy+sh+50
 def ctr(txt,font,y,fill):
     w=d.textlength(txt,font=font); d.text(((W-w)/2,y),txt,font=font,fill=fill)
-fm=ImageFont.truetype(FD,96); ctr("Seguimi qui",fm,yb,CREAM)
-fs=ImageFont.truetype(FD,52)
-ctr("per non perderti i prossimi",fs,yb+150,CREAM)
-ctr("giorni del barattolo!",fs,yb+214,CREAM)
-fhnd=ImageFont.truetype(FG,100); ctr("@manurippa",fhnd,yb+300,GOLD)
-img.save("g5/assets/endcard.png"); print("endcard Seguimi ok")
+ctr("Commenta",ImageFont.truetype(FD,62),yb,CREAM)
+ctr("«BARATTOLO»",ImageFont.truetype(FD,104),yb+74,GOLD)
+ctr("per accedere al canale Instagram",ImageFont.truetype(FD,47),yb+222,CREAM)
+ctr("e ricevere l'esercizio completo",ImageFont.truetype(FD,47),yb+282,CREAM)
+ctr("@manurippa",ImageFont.truetype(FG,84),yb+360,GOLD)
+img.save("g5/assets/endcard.png"); print("endcard BARATTOLO/Instagram ok")
