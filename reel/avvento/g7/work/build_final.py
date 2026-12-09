@@ -13,7 +13,7 @@ cues=[
  (35.5,39.5,"è la passeggiata sul bacino."),
  (39.5,43.7,"Facciamola sul tappetino, per ritrovare\nla mobilità della colonna."),
  (43.8,48.5,"Sai quelle giornate in cui dici\n«oggi mi sento particolarmente rigida»,"),
- (48.5,51.5,"come se avessi qualcosa\naggrappato alla schiena?"),
+ (48.5,51.5,"come se avessi qualcosa\naggrappato alla schiena."),
  (51.5,53.8,"Ecco, questo esercizio\nti farà sentire leggera leggera."),
  (53.8,57.5,"Allora andiamo a camminare\ncon i glutei!"),
  (57.5,62.6,"1, 2, 3, 4, 5, 6…"),
