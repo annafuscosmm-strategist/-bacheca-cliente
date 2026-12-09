@@ -1,24 +1,25 @@
 import os
 FONT="fonts/DMSerifDisplay.ttf"; SUBY=1640
+# timeline TAGLIATA: rimosso "siamo al giorno 10" [8.56-9.68], tutto dopo -1.12
 cues=[
  (0.2,2.6,"Ciao e benvenuta\nall'interno della mia rubrica:"),
  (2.6,4.8,"il barattolo dell'Avvento."),
  (4.8,8.5,"Ogni giorno apriamo insieme questo\nbarattolino, fino al 24 dicembre."),
- (8.5,11.3,"Siamo al giorno 10\ne vediamo oggi quale esercizio"),
- (11.3,15.1,"ci sarà all'interno,\nche faremo insieme. Io e te."),
- (15.1,19.5,"Un esercizio che faccio\nnelle mie lezioni di Pilates,"),
- (19.5,22.8,"ma che non è\nnecessariamente di Pilates,"),
- (22.8,26.1,"ma che ti serve a raggiungere\ni tuoi obiettivi."),
- (31.0,35.5,"Che bello! Questo lo facevo\na danza quando ero piccola:"),
- (35.5,39.5,"è la passeggiata sul bacino."),
- (39.5,43.7,"Facciamola sul tappetino, per ritrovare\nla mobilità della colonna."),
- (43.8,48.5,"Sai quelle giornate in cui dici\n«oggi mi sento particolarmente rigida»,"),
- (48.5,51.5,"come se avessi qualcosa\naggrappato alla schiena."),
- (51.5,53.8,"Ecco, questo esercizio\nti farà sentire leggera leggera."),
- (53.8,57.5,"Allora andiamo a camminare\ncon i glutei!"),
- (57.5,62.6,"1, 2, 3, 4, 5, 6…"),
- (63.0,64.7,"Torna indietro, vieni!"),
- (64.7,70.2,"Uno, due, tre, quattro,\ncinque, sei… otto!"),
+ (8.56,10.18,"E vediamo oggi\nquale esercizio"),
+ (10.18,13.98,"ci sarà all'interno,\nche faremo insieme. Io e te."),
+ (13.98,18.38,"Un esercizio che faccio\nnelle mie lezioni di Pilates,"),
+ (18.38,21.68,"ma che non è\nnecessariamente di Pilates,"),
+ (21.68,24.98,"ma che ti serve a raggiungere\ni tuoi obiettivi."),
+ (29.88,34.38,"Che bello! Questo lo facevo\na danza quando ero piccola:"),
+ (34.38,38.38,"è la passeggiata sul bacino."),
+ (38.38,42.58,"Facciamola sul tappetino, per ritrovare\nla mobilità della colonna."),
+ (42.68,47.38,"Sai quelle giornate in cui dici\n«oggi mi sento particolarmente rigida»,"),
+ (47.38,50.38,"come se avessi qualcosa\naggrappato alla schiena."),
+ (50.38,52.68,"Ecco, questo esercizio\nti farà sentire leggera leggera."),
+ (52.68,56.38,"Allora andiamo a camminare\ncon i glutei!"),
+ (56.38,61.48,"1, 2, 3, 4, 5, 6…"),
+ (61.88,63.58,"Torna indietro, vieni!"),
+ (63.58,69.08,"Uno, due, tre, quattro,\ncinque, sei… otto!"),
 ]
 os.makedirs("g7/work/subs",exist_ok=True)
 F=[]
@@ -36,9 +37,8 @@ for i,(s,e,txt) in enumerate(cues):
              f"shadowcolor=black@0.55:shadowx=3:shadowy=4:line_spacing=10:"
              f"x=(w-text_w)/2:y={SUBY}-text_h:enable='between(t,{s},{e})'[{nxt}]")
     cur=nxt
-# box "Seguimi qui" nel finale
-F.append("[3:v]format=rgba,fade=t=in:st=64.0:d=0.5:alpha=1[fc]")
-F.append(f"[{cur}][fc]overlay=0:0:enable='gte(t,64.0)'[withbox]")
+F.append("[3:v]format=rgba,fade=t=in:st=62.88:d=0.5:alpha=1[fc]")
+F.append(f"[{cur}][fc]overlay=0:0:enable='gte(t,62.88)'[withbox]")
 F.append("[withbox]tpad=stop_mode=clone:stop_duration=2.6[outv]")
 open("g7/work/final.txt","w").write(";\n".join(F)+"\n")
-print(f"{len(cues)} sottotitoli, box da 64.0s + freeze 2.6s")
+print(f"{len(cues)} sottotitoli, box 62.88s, timeline tagliata")

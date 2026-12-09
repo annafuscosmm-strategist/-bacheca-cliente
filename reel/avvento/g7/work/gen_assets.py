@@ -15,10 +15,10 @@ def flake(dr,cx,cy,s,col):
         r=math.radians(a); dr.line([cx,cy,cx+s*math.cos(r),cy+s*math.sin(r)],fill=col,width=3)
 flake(d,bx0+50,by0+50,18,(222,186,120,255)); flake(d,bx1-50,by0+50,18,(222,186,120,255))
 img.save("g7/assets/title.png")
-# BADGE Giorno 10
+# BADGE Giorno 9
 img=Image.new("RGBA",(W,H),(0,0,0,0)); d=ImageDraw.Draw(img)
 fb=ImageFont.truetype(FD,60)
-txt="Giorno 10"; tx=96; tw=d.textlength(txt,font=fb)
+txt="Giorno 9"; tx=96; tw=d.textlength(txt,font=fb)
 gap=16; bd=36; padr=26
 bx0b=60; bxr=int(tx+tw+gap+bd+padr)
 d.rounded_rectangle([bx0b,105,bxr,225],radius=33,fill=(30,74,52,220),outline=(214,178,110,255),width=4)
@@ -26,4 +26,4 @@ d.text((tx,132),txt,font=fb,fill=(245,240,232,255))
 ex0=int(tx+tw+gap); ey0=146
 d.ellipse([ex0,ey0,ex0+bd,ey0+bd],fill=(170,30,40,255),outline=(214,178,110,255),width=3)
 img.save("g7/assets/badge.png")
-print("title + badge (Giorno 10) @1080x1920 ok")
+print("title + badge (Giorno 9) @1080x1920 ok")
