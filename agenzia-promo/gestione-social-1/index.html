@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=1080, height=1920" />
-<title>Marketing Verace — 2 posti gestione social</title>
+<title>Marketing Verace — Risultati veri (2 posti gestione social)</title>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 <style>
 @font-face{font-family:'Outfit';src:url('assets/fonts/outfit-400.ttf') format('truetype');font-weight:400;font-display:block}
@@ -14,18 +14,44 @@
 @font-face{font-family:'Playfair';src:url('assets/fonts/playfair-display-700-italic.woff2') format('woff2');font-weight:700;font-style:italic;font-display:block}
 :root{--panna:#F3E9D6;--cream:#FCF7EE;--ink:#2B2724;--ink2:#6b625a;--oro:#C7A45E;--oroV:#E0B64A;--bordeaux:#780001;--bordeauxD:#5c0001;--rosino:#A8636A;--verde:#4E7A52}
 *{margin:0;padding:0;box-sizing:border-box}
-#root{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:'Outfit',system-ui,sans-serif;background:var(--panna)}
+#root{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:'Outfit',system-ui,sans-serif;background:var(--cream)}
 .scene{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 90px;text-align:center;opacity:0}
 .bg{position:absolute;inset:0;z-index:0}
 .scene>*:not(.bg):not(.pep){position:relative;z-index:2}
 .pep{position:absolute;z-index:1}
-.eyebrow{font-weight:700;letter-spacing:.26em;font-size:36px;text-transform:uppercase;margin-bottom:34px}
+.eyebrow{font-weight:700;letter-spacing:.26em;font-size:36px;text-transform:uppercase}
 .t{font-weight:800;font-size:120px;line-height:1.0;letter-spacing:-.03em}
 .obl{font-family:'Playfair';font-style:italic;font-weight:700}
 .sub{font-weight:500;font-size:50px;margin-top:30px}
-.lista{display:flex;flex-direction:column;gap:30px;margin-top:54px;text-align:left}
-.li{display:flex;align-items:center;gap:30px;font-weight:700;font-size:56px;letter-spacing:-.01em}
-.li .ck{width:76px;height:76px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:800}
+
+/* phone mockup */
+.ph{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:600px;height:1222px;border-radius:72px;
+  background:var(--ink);padding:15px;box-shadow:0 60px 130px -34px rgba(43,39,36,.6);z-index:2}
+.ph .scr{width:100%;height:100%;border-radius:58px;overflow:hidden;background:#fff;position:relative}
+.ph .scr img.feed{position:absolute;top:0;left:-6%;width:112%;display:block}
+/* lower-third number band */
+.band{position:absolute;left:0;right:0;bottom:0;padding:230px 42px 54px;text-align:left;color:var(--cream);
+  background:linear-gradient(to top, rgba(92,0,1,.97) 0%, rgba(120,0,1,.92) 46%, rgba(120,0,1,.55) 78%, rgba(120,0,1,0) 100%)}
+.band .num{font-size:118px;font-weight:800;line-height:.95;letter-spacing:-.02em}
+.band .lbl{font-size:40px;font-weight:600;margin-top:12px;color:#F6E7C9;line-height:1.22}
+/* client name pill (top of phone) */
+.tagc{position:absolute;left:30px;top:30px;z-index:3;background:var(--cream);color:var(--bordeaux);border-radius:999px;
+  padding:13px 34px;font-weight:700;font-size:38px;box-shadow:0 14px 30px -12px rgba(0,0,0,.4);display:flex;align-items:center;gap:16px}
+.tagc .dot{width:20px;height:20px;border-radius:50%;background:var(--verde);flex:none}
+/* "schermata reale" authenticity chip */
+.proof{position:absolute;z-index:4;background:#fff;border:4px solid var(--oro);border-radius:22px;padding:14px;
+  box-shadow:0 26px 60px -18px rgba(0,0,0,.55)}
+.proof img{display:block;border-radius:10px}
+.proof .stamp{position:absolute;top:-26px;left:18px;background:var(--oro);color:#3a2a08;font-weight:800;font-size:24px;
+  letter-spacing:.08em;text-transform:uppercase;padding:6px 16px;border-radius:999px}
+.lab{position:absolute;z-index:3;font-weight:700;font-size:40px;color:var(--bordeaux)}
+
+/* review cards */
+.rcard{position:absolute;background:#fff;border-radius:34px;padding:22px;box-shadow:0 34px 80px -26px rgba(43,39,36,.5);
+  border:1px solid rgba(43,39,36,.06)}
+.rcard img{display:block;border-radius:18px;width:100%}
+.rcard .by{font-weight:700;font-size:34px;color:var(--bordeaux);margin-top:16px;padding:0 6px}
+
 .kwpill{display:inline-block;background:var(--cream);color:var(--bordeaux);border:5px solid var(--oro);border-radius:999px;
   padding:4px 70px 26px;font-size:150px;font-weight:800;letter-spacing:.02em;margin-top:18px;box-shadow:0 28px 66px -22px rgba(0,0,0,.5)}
 .logo{display:flex;flex-direction:column;align-items:center}
@@ -34,53 +60,100 @@
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="17.4" data-width="1080" data-height="1920">
+<div id="root" data-composition-id="main" data-start="0" data-duration="21.4" data-width="1080" data-height="1920">
 
-  <!-- HOOK: 2 posti -->
+  <!-- 1 HOOK -->
   <div class="scene" id="s1">
-    <div class="bg" style="background:radial-gradient(900px 820px at 50% 40%, #FCF7EE 0%, #F3E9D6 82%)"></div>
-    <div class="t" id="s1a" style="color:var(--ink);font-size:72px">Apro solo</div>
-    <div class="t" id="s1big" style="color:var(--bordeaux);font-size:360px;line-height:.9;margin:6px 0">2</div>
-    <div class="t" id="s1b" style="color:var(--ink);font-size:96px">posti</div>
-    <div class="sub obl" id="s1s" style="color:var(--ink2)">per la gestione social</div>
+    <div class="bg" style="background:radial-gradient(940px 860px at 50% 40%, #FCF7EE 0%, #F3E9D6 84%)"></div>
+    <div class="eyebrow" id="s1e" style="color:var(--bordeaux);margin-bottom:40px">gestione social</div>
+    <div class="t" id="s1a" style="color:var(--ink);font-size:118px">Non prometto<br>numeri.</div>
+    <div class="t" id="s1b" style="color:var(--bordeaux);font-size:140px;margin-top:40px">Te li <span class="obl" style="color:var(--oro)">mostro.</span></div>
   </div>
 
-  <!-- POSIZIONAMENTO -->
-  <div class="scene" id="pos">
-    <div class="bg" style="background:radial-gradient(1000px 900px at 50% 40%, #96191A 0%, #780001 60%, #5c0001 100%)"></div>
-    <div class="t" id="post1" style="color:var(--cream);font-size:92px">Non gestisco<br>profili.</div>
-    <div class="t" id="post2" style="color:var(--oroV);font-size:92px;margin-top:40px">Costruisco <span class="obl">sistemi</span><br>che si tengono.</div>
-  </div>
-
-  <!-- COSA INCLUDE -->
-  <div class="scene" id="incl">
-    <div class="bg" style="background:radial-gradient(900px 820px at 50% 42%, #FCF7EE 0%, #F3E9D6 80%)"></div>
-    <div class="eyebrow" style="color:var(--bordeaux)">la gestione social</div>
-    <div class="lista" id="incll" style="color:var(--ink)">
-      <div class="li"><span class="ck" style="background:var(--bordeaux);color:var(--cream)">✓</span>Piano editoriale</div>
-      <div class="li"><span class="ck" style="background:var(--bordeaux);color:var(--cream)">✓</span>Pubblicazione costante</div>
-      <div class="li"><span class="ck" style="background:var(--bordeaux);color:var(--cream)">✓</span>Community: commenti &amp; DM</div>
-      <div class="li"><span class="ck" style="background:var(--bordeaux);color:var(--cream)">✓</span>Report ogni mese</div>
+  <!-- 2 SARA -->
+  <div class="scene" id="sc1">
+    <div class="bg" style="background:radial-gradient(1000px 1000px at 50% 44%, #FCF7EE 0%, #EFE2C9 100%)"></div>
+    <div class="ph" id="ph1">
+      <div class="scr">
+        <img class="feed" src="assets/media/sara-manzin-1d410e.jpg" alt="">
+        <div class="tagc"><span class="dot"></span>Sara · coach</div>
+        <div class="band">
+          <div class="num">2,1 mln</div>
+          <div class="lbl">visualizzazioni con 2 reel semplici<br>+2.200 follower · +45% visite al profilo</div>
+        </div>
+      </div>
+    </div>
+    <div class="proof" id="pf1" style="width:320px;right:112px;top:360px;transform:rotate(5deg)">
+      <div class="stamp">schermata reale</div>
+      <img src="assets/media/sara-insights-reel1.jpg" style="width:292px">
+    </div>
+    <div class="proof" id="pf2" style="width:300px;left:120px;bottom:300px;transform:rotate(-6deg)">
+      <img src="assets/media/sara-insights-reel2.jpg" style="width:272px">
     </div>
   </div>
 
-  <!-- PER CHI -->
-  <div class="scene" id="chi">
-    <div class="bg" style="background:radial-gradient(1000px 900px at 50% 42%, #F0D98F 0%, #E0B64A 50%, #CDA235 100%)"></div>
-    <div class="eyebrow" style="color:#7a3b10">per chi è</div>
-    <div class="t" id="chit" style="color:var(--ink);font-size:84px">Professioniste di<br><span style="color:var(--bordeaux)">salute &amp; benessere</span></div>
-    <div class="sub" id="chis" style="color:#5a3a12;font-weight:600">con un'attività già avviata</div>
+  <!-- 3 ALESSANDRA -->
+  <div class="scene" id="sc2">
+    <div class="bg" style="background:radial-gradient(1000px 1000px at 50% 44%, #FCF7EE 0%, #EFE2C9 100%)"></div>
+    <div class="ph" id="ph2">
+      <div class="scr">
+        <img class="feed" src="assets/media/alessandra-guidone-feed.jpg" alt="">
+        <div class="tagc"><span class="dot"></span>Alessandra · beauty academy</div>
+        <div class="band">
+          <div class="num">159.623</div>
+          <div class="lbl">visualizzazioni su un solo reel<br>99,6% pubblico nuovo e in target</div>
+        </div>
+      </div>
+    </div>
   </div>
 
-  <!-- CTA -->
-  <div class="scene" id="cta">
+  <!-- 4 ROBERTO -->
+  <div class="scene" id="sc3">
+    <div class="bg" style="background:radial-gradient(1000px 1000px at 50% 44%, #FCF7EE 0%, #EFE2C9 100%)"></div>
+    <div class="ph" id="ph3">
+      <div class="scr">
+        <img class="feed" src="assets/media/roberto-uliano-feed.jpg" alt="">
+        <div class="tagc"><span class="dot"></span>Dott. Uliano · nutrizionista</div>
+        <div class="band">
+          <div class="num">63 · 149 · 30</div>
+          <div class="lbl">contatti · richieste di appuntamento · conferme<br>in 3 mesi di lead generation</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5 REVIEWS -->
+  <div class="scene" id="rev">
+    <div class="bg" style="background:radial-gradient(1000px 920px at 50% 40%, #FCF7EE 0%, #F3E9D6 86%)"></div>
+    <div class="eyebrow" id="revE" style="color:var(--bordeaux);position:absolute;top:210px">e le clienti?</div>
+    <div class="rcard" id="rc1" style="width:520px;left:80px;top:360px;transform:rotate(-5deg)">
+      <img src="assets/media/review-ccf8a3.jpg"></div>
+    <div class="rcard" id="rc2" style="width:470px;right:80px;top:410px;transform:rotate(5deg)">
+      <img src="assets/media/review-ac16e4.jpg"></div>
+    <div class="rcard" id="rc3" style="width:560px;left:110px;bottom:240px;transform:rotate(3deg)">
+      <img src="assets/media/review-4542dc.jpg"></div>
+    <div class="rcard" id="rc4" style="width:420px;right:110px;bottom:280px;transform:rotate(-4deg)">
+      <img src="assets/media/review-72d217.jpg"></div>
+  </div>
+
+  <!-- 6 DUE POSTI -->
+  <div class="scene" id="posti">
     <div class="bg" style="background:radial-gradient(1000px 900px at 50% 40%, #96191A 0%, #780001 60%, #5c0001 100%)"></div>
-    <div class="t" id="ctat" style="color:var(--cream);font-size:90px">Commenta</div>
-    <div class="kwpill" id="ctapill">POSTO</div>
-    <div class="sub" id="ctas" style="color:var(--cream);font-weight:600">e ti scrivo per la call gratuita</div>
+    <div class="t" id="po1" style="color:var(--cream);font-size:86px">Ora apro</div>
+    <div class="t" id="pobig" style="color:var(--oroV);font-size:340px;line-height:.9;margin:4px 0">2</div>
+    <div class="t" id="po2" style="color:var(--cream);font-size:92px">posti</div>
+    <div class="sub obl" id="po3" style="color:#F1D9A7">per la gestione social</div>
   </div>
 
-  <!-- LOGO -->
+  <!-- 7 CTA -->
+  <div class="scene" id="cta">
+    <div class="bg" style="background:radial-gradient(1000px 900px at 50% 40%, #FCF7EE 0%, #F0E4CC 100%)"></div>
+    <div class="t" id="ctat" style="color:var(--ink);font-size:90px">Commenta</div>
+    <div class="kwpill" id="ctapill">POSTO</div>
+    <div class="sub" id="ctas" style="color:var(--bordeaux);font-weight:600">e ti scrivo per la call gratuita</div>
+  </div>
+
+  <!-- 8 LOGO -->
   <div class="scene" id="logo">
     <div class="bg" style="background:radial-gradient(1000px 900px at 50% 42%, #FCF7EE 0%, #F0E4CC 100%)"></div>
     <svg class="pep" id="pepL" style="left:150px;top:640px;transform:rotate(-18deg)" width="80" height="120"></svg>
@@ -101,44 +174,69 @@
   pep(document.getElementById('pepL'));pep(document.getElementById('pepR'));
 
   const tl=gsap.timeline({paused:true});
-  function scene(id,tin,tout){tl.fromTo('#'+id,{opacity:0},{opacity:1,duration:.28,ease:'power1.out'},tin);if(tout!=null)tl.to('#'+id,{opacity:0,duration:.25,ease:'power2.in'},tout);}
+  function scene(id,tin,tout){tl.fromTo('#'+id,{opacity:0},{opacity:1,duration:.3,ease:'power1.out'},tin);if(tout!=null)tl.to('#'+id,{opacity:0,duration:.28,ease:'power2.in'},tout);}
+  // feed slow-scroll
+  function panFeed(sel,tin,dur){tl.fromTo(sel,{y:0},{y:-150,duration:dur,ease:'none'},tin);}
+  // phone entrance
+  function phoneIn(sel,tin){tl.fromTo(sel,{scale:.9,opacity:0},{scale:1,opacity:1,duration:.55,ease:'back.out(1.5)'},tin);}
 
-  // HOOK
-  scene('s1',0.2,2.6);
-  tl.fromTo('#s1a',{opacity:0,y:18},{opacity:1,y:0,duration:.4},0.35);
-  tl.fromTo('#s1big',{opacity:0,scale:.5},{opacity:1,scale:1,duration:.6,ease:'back.out(1.8)'},0.6);
-  tl.fromTo('#s1b',{opacity:0,y:16},{opacity:1,y:0,duration:.4},1.0);
-  tl.fromTo('#s1s',{opacity:0,y:14},{opacity:1,y:0,duration:.45},1.25);
+  // 1 HOOK  (0 - 2.6)
+  scene('s1',0.15,2.35);
+  tl.fromTo('#s1e',{opacity:0,y:-10},{opacity:1,y:0,duration:.4},0.3);
+  tl.fromTo('#s1a',{opacity:0,y:22},{opacity:1,y:0,duration:.5,ease:'power3.out'},0.55);
+  tl.fromTo('#s1b',{opacity:0,y:22},{opacity:1,y:0,duration:.55,ease:'power3.out'},1.1);
 
-  // POSIZIONAMENTO
-  scene('pos',2.65,5.3);
-  tl.fromTo('#post1',{opacity:0,y:24},{opacity:1,y:0,duration:.5,ease:'power3.out'},2.8);
-  tl.fromTo('#post2',{opacity:0,y:24},{opacity:1,y:0,duration:.55,ease:'power3.out'},3.5);
+  // 2 SARA (2.6 - 6.1)
+  scene('sc1',2.6,5.85);
+  phoneIn('#ph1',2.7);
+  panFeed('#sc1 .feed',2.9,3.0);
+  tl.fromTo('#sc1 .band',{opacity:0,y:40},{opacity:1,y:0,duration:.5,ease:'power3.out'},3.25);
+  tl.fromTo('#sc1 .tagc',{opacity:0,y:-14},{opacity:1,y:0,duration:.4},3.1);
+  tl.fromTo('#pf1',{opacity:0,scale:.6,rotation:18},{opacity:1,scale:1,rotation:5,duration:.5,ease:'back.out(1.7)'},3.7);
+  tl.fromTo('#pf2',{opacity:0,scale:.6,rotation:-20},{opacity:1,scale:1,rotation:-6,duration:.5,ease:'back.out(1.7)'},4.05);
 
-  // COSA INCLUDE
-  scene('incl',5.35,8.8);
-  tl.fromTo('#incl .eyebrow',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},5.5);
-  tl.fromTo('#incll .li',{opacity:0,x:-40},{opacity:1,x:0,duration:.42,stagger:.22,ease:'power2.out'},5.7);
+  // 3 ALESSANDRA (6.1 - 9.0)
+  scene('sc2',6.1,8.75);
+  phoneIn('#ph2',6.2);
+  panFeed('#sc2 .feed',6.35,2.5);
+  tl.fromTo('#sc2 .tagc',{opacity:0,y:-14},{opacity:1,y:0,duration:.4},6.55);
+  tl.fromTo('#sc2 .band',{opacity:0,y:40},{opacity:1,y:0,duration:.5,ease:'power3.out'},6.75);
 
-  // PER CHI
-  scene('chi',8.85,11.2);
-  tl.fromTo('#chi .eyebrow',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},9.0);
-  tl.fromTo('#chit',{opacity:0,y:22},{opacity:1,y:0,duration:.55,ease:'power3.out'},9.2);
-  tl.fromTo('#chis',{opacity:0,y:16},{opacity:1,y:0,duration:.5},9.7);
+  // 4 ROBERTO (9.0 - 11.9)
+  scene('sc3',9.0,11.65);
+  phoneIn('#ph3',9.1);
+  panFeed('#sc3 .feed',9.25,2.5);
+  tl.fromTo('#sc3 .tagc',{opacity:0,y:-14},{opacity:1,y:0,duration:.4},9.45);
+  tl.fromTo('#sc3 .band',{opacity:0,y:40},{opacity:1,y:0,duration:.5,ease:'power3.out'},9.65);
 
-  // CTA
-  scene('cta',11.25,14.6);
-  tl.fromTo('#ctat',{opacity:0,y:20},{opacity:1,y:0,duration:.5,ease:'power3.out'},11.45);
-  tl.fromTo('#ctapill',{opacity:0,scale:.7},{opacity:1,scale:1,duration:.55,ease:'back.out(1.8)'},11.7);
-  tl.to('#ctapill',{scale:1.05,duration:.5,yoyo:true,repeat:3,ease:'sine.inOut'},12.4);
-  tl.fromTo('#ctas',{opacity:0,y:14},{opacity:1,y:0,duration:.45},12.05);
+  // 5 REVIEWS (11.9 - 14.7)
+  scene('rev',11.9,14.5);
+  tl.fromTo('#revE',{opacity:0,y:-10},{opacity:1,y:0,duration:.4},12.05);
+  tl.fromTo('#rc1',{opacity:0,y:60,rotation:-14},{opacity:1,y:0,rotation:-5,duration:.5,ease:'back.out(1.5)'},12.15);
+  tl.fromTo('#rc2',{opacity:0,y:60,rotation:14},{opacity:1,y:0,rotation:5,duration:.5,ease:'back.out(1.5)'},12.4);
+  tl.fromTo('#rc3',{opacity:0,y:60,rotation:12},{opacity:1,y:0,rotation:3,duration:.5,ease:'back.out(1.5)'},12.65);
+  tl.fromTo('#rc4',{opacity:0,y:60,rotation:-12},{opacity:1,y:0,rotation:-4,duration:.5,ease:'back.out(1.5)'},12.9);
 
-  // LOGO
-  scene('logo',14.7);
-  tl.fromTo('#logo .logo img',{opacity:0,scale:.82,y:20},{opacity:1,scale:1,y:0,duration:.75,ease:'back.out(1.5)'},14.9);
-  tl.fromTo('#logo .tg',{opacity:0,letterSpacing:'.45em'},{opacity:1,letterSpacing:'.24em',duration:.65,ease:'power2.out'},15.4);
-  tl.fromTo('#pepL',{opacity:0,scale:.4,rotation:-40},{opacity:1,scale:1,rotation:-18,duration:.55,ease:'back.out(1.8)'},15.2);
-  tl.fromTo('#pepR',{opacity:0,scale:.4,rotation:40},{opacity:1,scale:1,rotation:14,duration:.55,ease:'back.out(1.8)'},15.4);
+  // 6 DUE POSTI (14.7 - 17.3)
+  scene('posti',14.7,17.1);
+  tl.fromTo('#po1',{opacity:0,y:18},{opacity:1,y:0,duration:.4},14.9);
+  tl.fromTo('#pobig',{opacity:0,scale:.5},{opacity:1,scale:1,duration:.6,ease:'back.out(1.8)'},15.1);
+  tl.fromTo('#po2',{opacity:0,y:16},{opacity:1,y:0,duration:.4},15.5);
+  tl.fromTo('#po3',{opacity:0,y:14},{opacity:1,y:0,duration:.45},15.75);
+
+  // 7 CTA (17.3 - 19.5)
+  scene('cta',17.3,19.4);
+  tl.fromTo('#ctat',{opacity:0,y:20},{opacity:1,y:0,duration:.5,ease:'power3.out'},17.5);
+  tl.fromTo('#ctapill',{opacity:0,scale:.7},{opacity:1,scale:1,duration:.55,ease:'back.out(1.8)'},17.75);
+  tl.to('#ctapill',{scale:1.05,duration:.5,yoyo:true,repeat:2,ease:'sine.inOut'},18.4);
+  tl.fromTo('#ctas',{opacity:0,y:14},{opacity:1,y:0,duration:.45},18.1);
+
+  // 8 LOGO (19.5 - end)
+  scene('logo',19.5);
+  tl.fromTo('#logo .logo img',{opacity:0,scale:.82,y:20},{opacity:1,scale:1,y:0,duration:.75,ease:'back.out(1.5)'},19.7);
+  tl.fromTo('#logo .tg',{opacity:0,y:12},{opacity:1,y:0,duration:.6,ease:'power2.out'},20.2);
+  tl.fromTo('#pepL',{opacity:0,scale:.4,rotation:-40},{opacity:1,scale:1,rotation:-18,duration:.55,ease:'back.out(1.8)'},20.0);
+  tl.fromTo('#pepR',{opacity:0,scale:.4,rotation:40},{opacity:1,scale:1,rotation:14,duration:.55,ease:'back.out(1.8)'},20.2);
 
   window.__timelines=window.__timelines||{};
   window.__timelines['main']=tl;
