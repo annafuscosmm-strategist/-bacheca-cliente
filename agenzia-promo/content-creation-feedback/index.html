@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Marketing Verace — Content Creation · Feedback</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Outfit';src:url('assets/fonts/outfit-400.ttf') format('truetype');font-weight:400;font-display:block}
+@font-face{font-family:'Outfit';src:url('assets/fonts/outfit-500.ttf') format('truetype');font-weight:500;font-display:block}
+@font-face{font-family:'Outfit';src:url('assets/fonts/outfit-600.ttf') format('truetype');font-weight:600;font-display:block}
+@font-face{font-family:'Outfit';src:url('assets/fonts/outfit-700.ttf') format('truetype');font-weight:700;font-display:block}
+@font-face{font-family:'Outfit';src:url('assets/fonts/outfit-800.woff2') format('woff2');font-weight:800;font-display:block}
+@font-face{font-family:'Playfair';src:url('assets/fonts/playfair-display-700-italic.woff2') format('woff2');font-weight:700;font-style:italic;font-display:block}
+:root{--panna:#F3E9D6;--cream:#FCF7EE;--ink:#2B2724;--ink2:#6b625a;--oro:#C7A45E;--oroV:#E0B64A;--bordeaux:#780001;--bordeauxD:#5c0001;--rosino:#A8636A;--verde:#4E7A52}
+*{margin:0;padding:0;box-sizing:border-box}
+#root{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:'Outfit',system-ui,sans-serif;background:var(--panna)}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 90px;text-align:center;opacity:0}
+.bg{position:absolute;inset:0;z-index:0}
+.scene>*:not(.bg):not(.pep){position:relative;z-index:2}
+.pep{position:absolute;z-index:1}
+.eyebrow{font-weight:700;letter-spacing:.26em;font-size:36px;text-transform:uppercase;margin-bottom:34px}
+.t{font-weight:800;font-size:120px;line-height:1.0;letter-spacing:-.03em}
+.obl{font-family:'Playfair';font-style:italic;font-weight:700}
+.sub{font-weight:500;font-size:50px;margin-top:30px}
+/* lista "noi" */
+.lista{display:flex;flex-direction:column;gap:30px;margin-top:52px}
+.li{display:flex;align-items:center;gap:30px;font-weight:700;font-size:58px;letter-spacing:-.01em}
+.li .ck{width:76px;height:76px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:800}
+/* feedback card (stile caso-studio: avorio, riquadro arrotondato) */
+.fbcard{width:906px;background:var(--cream);border-radius:46px;padding:92px 70px 68px;position:relative;
+  box-shadow:0 38px 90px -30px rgba(80,40,10,.5);border:3px solid rgba(199,164,94,.55)}
+.fbcard .mark{position:absolute;top:28px;left:56px;font-family:'Playfair';font-style:italic;font-weight:700;font-size:170px;line-height:1;color:var(--oro);opacity:.9}
+.fbtext{font-weight:500;font-size:54px;line-height:1.32;color:var(--ink);text-align:left}
+.fbtext b{color:var(--bordeaux);font-weight:700}
+.fbtext i{font-family:'Playfair';font-style:italic;color:var(--rosino);font-weight:700}
+.fbstars{margin-top:40px;font-size:46px;color:var(--oroV);letter-spacing:8px;text-align:left}
+.fbby{margin-top:16px;font-weight:700;font-size:30px;color:var(--ink2);text-transform:uppercase;letter-spacing:.16em;text-align:left}
+/* cta */
+.kwpill{display:inline-block;background:var(--cream);color:var(--bordeaux);border:5px solid var(--oro);border-radius:999px;
+  padding:4px 66px 26px;font-size:150px;font-weight:800;letter-spacing:.01em;margin-top:18px;box-shadow:0 28px 66px -22px rgba(0,0,0,.5)}
+/* logo */
+.logo{display:flex;flex-direction:column;align-items:center}
+.logo img{width:540px;height:auto;display:block}
+.logo .tg{font-weight:600;letter-spacing:.24em;font-size:33px;color:var(--bordeaux);text-transform:uppercase;margin-top:12px}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="24.6" data-width="1080" data-height="1920">
+
+  <!-- HOOK -->
+  <div class="scene" id="s1">
+    <div class="bg" style="background:radial-gradient(900px 820px at 50% 40%, #FCF7EE 0%, #F3E9D6 82%)"></div>
+    <div class="eyebrow" id="s1e" style="color:var(--bordeaux)">Content Creation</div>
+    <div class="t" id="s1t" style="color:var(--ink)">Desideri creare</div>
+    <div class="t" id="s1big" style="color:var(--bordeaux);font-size:220px;margin-top:8px">20-30</div>
+    <div class="t" id="s1t2" style="color:var(--ink);font-size:84px;margin-top:4px">contenuti video</div>
+    <div class="sub obl" id="s1s" style="color:var(--ink2)">in un solo giorno?</div>
+  </div>
+
+  <!-- NOI: copioni + editing -->
+  <div class="scene" id="noi">
+    <div class="bg" style="background:radial-gradient(1000px 900px at 50% 40%, #96191A 0%, #780001 60%, #5c0001 100%)"></div>
+    <div class="eyebrow" style="color:var(--oroV)">a questo pensiamo noi</div>
+    <div class="t" id="noit" style="color:var(--cream);font-size:112px">Ci pensiamo<br>noi.</div>
+    <div class="lista" id="noil" style="color:var(--cream)">
+      <div class="li"><span class="ck" style="background:var(--oroV);color:var(--ink)">✓</span>Scriviamo i copioni</div>
+      <div class="li"><span class="ck" style="background:var(--oroV);color:var(--ink)">✓</span>Giriamo e montiamo</div>
+    </div>
+  </div>
+
+  <!-- TU: outfit + location -->
+  <div class="scene" id="tu">
+    <div class="bg" style="background:radial-gradient(900px 820px at 50% 42%, #FCF7EE 0%, #F3E9D6 80%)"></div>
+    <div class="eyebrow" style="color:var(--bordeaux)">il tuo unico pensiero</div>
+    <div class="t" id="tut" style="color:var(--ink)">Outfit e<br><span style="color:var(--bordeaux)">location.</span></div>
+    <div class="sub" id="tus" style="color:var(--ink2);font-weight:600">a tutto il resto pensiamo noi</div>
+  </div>
+
+  <!-- FEEDBACK title -->
+  <div class="scene" id="fbt">
+    <div class="bg" style="background:radial-gradient(1000px 900px at 50% 42%, #F0D98F 0%, #E0B64A 50%, #CDA235 100%)"></div>
+    <div class="eyebrow" style="color:#7a3b10">feedback reali</div>
+    <div class="t" id="fbtt" style="color:var(--ink);font-size:108px">Le parole di<br>chi l'ha fatto.</div>
+  </div>
+
+  <!-- FEEDBACK 1 -->
+  <div class="scene" id="fb1">
+    <div class="bg" style="background:radial-gradient(900px 820px at 50% 40%, #FCF7EE 0%, #F3E9D6 82%)"></div>
+    <div class="fbcard">
+      <div class="mark">&ldquo;</div>
+      <div class="fbtext">Ha compreso la mia <b>identità professionale</b> e il messaggio che voglio trasmettere. Ha mantenuto la mia <i>autenticità</i>, senza trasformarmi in un personaggio.</div>
+      <div class="fbstars">★★★★★</div>
+      <div class="fbby">— una cliente Marketing Verace</div>
+    </div>
+  </div>
+
+  <!-- FEEDBACK 2 -->
+  <div class="scene" id="fb2">
+    <div class="bg" style="background:radial-gradient(900px 820px at 50% 40%, #FCF7EE 0%, #F3E9D6 82%)"></div>
+    <div class="fbcard">
+      <div class="mark">&ldquo;</div>
+      <div class="fbtext">Mi ha accompagnata in ogni fase e aiutata a <b>raccontarmi senza snaturarmi</b>, facendomi sentire sempre <i>a mio agio</i>.</div>
+      <div class="fbstars">★★★★★</div>
+      <div class="fbby">— una cliente Marketing Verace</div>
+    </div>
+  </div>
+
+  <!-- FEEDBACK 3 -->
+  <div class="scene" id="fb3">
+    <div class="bg" style="background:radial-gradient(900px 820px at 50% 40%, #FCF7EE 0%, #F3E9D6 82%)"></div>
+    <div class="fbcard">
+      <div class="mark">&ldquo;</div>
+      <div class="fbtext">L'ho guardato, <b>mi piace tutto molto</b>. Mi ci rivedo, anche nel modo in cui è scritto, <i>non solo nel contenuto</i>.</div>
+      <div class="fbstars">★★★★★</div>
+      <div class="fbby">— una cliente Marketing Verace</div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="scene" id="cta">
+    <div class="bg" style="background:radial-gradient(1000px 900px at 50% 40%, #96191A 0%, #780001 60%, #5c0001 100%)"></div>
+    <div class="eyebrow" style="color:var(--oroV)">fissa il tuo shooting</div>
+    <div class="t" id="ctat" style="color:var(--cream);font-size:96px">Commenta</div>
+    <div class="kwpill" id="ctapill">CONTENT</div>
+    <div class="sub" id="ctas" style="color:var(--cream);font-weight:600">e organizziamo il tuo shooting</div>
+  </div>
+
+  <!-- LOGO -->
+  <div class="scene" id="logo">
+    <div class="bg" style="background:radial-gradient(1000px 900px at 50% 42%, #FCF7EE 0%, #F0E4CC 100%)"></div>
+    <svg class="pep" id="pepL" style="left:150px;top:640px;transform:rotate(-18deg)" width="80" height="120"></svg>
+    <svg class="pep" id="pepR" style="right:150px;top:1180px;transform:rotate(14deg)" width="80" height="120"></svg>
+    <div class="logo">
+      <img src="assets/logo_oro.png" alt="Marketing Verace">
+      <div class="tg">strategia · social · content · web</div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  function pep(el){if(!el)return;el.setAttribute('viewBox','0 0 40 60');
+    el.innerHTML='<path d="M20 13 C19 6 25 5 28 8 C26 10 25 12 22 13" fill="#4E7A52"/>'+
+     '<path d="M23 12 C34 18 33 40 21 52 C16 58 8 55 9 47 C9 43 13 41 16 43 C14 34 15 22 23 12 Z" fill="#C0392B"/>'+
+     '<path d="M24 18 C21 24 21 34 23 42" stroke="rgba(255,255,255,.5)" stroke-width="2" fill="none" stroke-linecap="round"/>';}
+  pep(document.getElementById('pepL'));pep(document.getElementById('pepR'));
+
+  const tl=gsap.timeline({paused:true});
+  function scene(id,tin,tout){tl.fromTo('#'+id,{opacity:0},{opacity:1,duration:.28,ease:'power1.out'},tin);if(tout!=null)tl.to('#'+id,{opacity:0,duration:.25,ease:'power2.in'},tout);}
+
+  // HOOK
+  scene('s1',0.2,2.5);
+  tl.fromTo('#s1e',{opacity:0,y:-14},{opacity:1,y:0,duration:.45},0.35);
+  tl.fromTo('#s1t',{opacity:0,y:22},{opacity:1,y:0,duration:.5,ease:'power3.out'},0.55);
+  tl.fromTo('#s1big',{opacity:0,scale:.7},{opacity:1,scale:1,duration:.6,ease:'back.out(1.7)'},0.8);
+  tl.fromTo('#s1t2',{opacity:0,y:16},{opacity:1,y:0,duration:.4},1.15);
+  tl.fromTo('#s1s',{opacity:0,y:14},{opacity:1,y:0,duration:.45},1.4);
+
+  // NOI
+  scene('noi',2.55,5.1);
+  tl.fromTo('#noi .eyebrow',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},2.7);
+  tl.fromTo('#noit',{opacity:0,y:24},{opacity:1,y:0,duration:.55,ease:'power3.out'},2.85);
+  tl.fromTo('#noil .li',{opacity:0,x:-40},{opacity:1,x:0,duration:.45,stagger:.18,ease:'power2.out'},3.25);
+
+  // TU
+  scene('tu',5.15,7.5);
+  tl.fromTo('#tu .eyebrow',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},5.3);
+  tl.fromTo('#tut',{opacity:0,y:24},{opacity:1,y:0,duration:.55,ease:'power3.out'},5.5);
+  tl.fromTo('#tus',{opacity:0,y:16},{opacity:1,y:0,duration:.5},6.0);
+
+  // FEEDBACK title
+  scene('fbt',7.55,8.9);
+  tl.fromTo('#fbt .eyebrow',{opacity:0},{opacity:1,duration:.4},7.7);
+  tl.fromTo('#fbtt',{opacity:0,scale:.9},{opacity:1,scale:1,duration:.5,ease:'back.out(1.5)'},7.85);
+
+  // FEEDBACK cards
+  [['fb1',8.95,12.0],['fb2',12.05,15.1],['fb3',15.15,18.2]].forEach(([id,ti,to])=>{
+    scene(id,ti,to);
+    tl.fromTo('#'+id+' .fbcard',{opacity:0,y:60,scale:.94},{opacity:1,y:0,scale:1,duration:.55,ease:'back.out(1.4)'},ti+0.1);
+    tl.fromTo('#'+id+' .fbstars',{opacity:0,scale:.6},{opacity:1,scale:1,duration:.4,ease:'back.out(2)'},ti+0.5);
+  });
+
+  // CTA
+  scene('cta',18.25,21.7);
+  tl.fromTo('#cta .eyebrow',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},18.45);
+  tl.fromTo('#ctat',{opacity:0,y:20},{opacity:1,y:0,duration:.5,ease:'power3.out'},18.6);
+  tl.fromTo('#ctapill',{opacity:0,scale:.7},{opacity:1,scale:1,duration:.55,ease:'back.out(1.8)'},18.85);
+  tl.to('#ctapill',{scale:1.05,duration:.5,yoyo:true,repeat:3,ease:'sine.inOut'},19.5);
+  tl.fromTo('#ctas',{opacity:0,y:14},{opacity:1,y:0,duration:.45},19.2);
+
+  // LOGO
+  scene('logo',21.8);
+  tl.fromTo('#logo .logo img',{opacity:0,scale:.82,y:20},{opacity:1,scale:1,y:0,duration:.75,ease:'back.out(1.5)'},22.0);
+  tl.fromTo('#logo .tg',{opacity:0,letterSpacing:'.45em'},{opacity:1,letterSpacing:'.24em',duration:.65,ease:'power2.out'},22.5);
+  tl.fromTo('#pepL',{opacity:0,scale:.4,rotation:-40},{opacity:1,scale:1,rotation:-18,duration:.55,ease:'back.out(1.8)'},22.3);
+  tl.fromTo('#pepR',{opacity:0,scale:.4,rotation:40},{opacity:1,scale:1,rotation:14,duration:.55,ease:'back.out(1.8)'},22.5);
+
+  window.__timelines=window.__timelines||{};
+  window.__timelines['main']=tl;
+})();
+</script>
+</body>
+</html>
