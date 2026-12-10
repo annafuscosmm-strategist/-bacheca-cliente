@@ -36,6 +36,13 @@
 .fbtext i{font-family:'Playfair';font-style:italic;color:var(--rosino);font-weight:700}
 .fbstars{margin-top:40px;font-size:46px;color:var(--oroV);letter-spacing:8px;text-align:left}
 .fbby{margin-top:16px;font-weight:700;font-size:30px;color:var(--ink2);text-transform:uppercase;letter-spacing:.16em;text-align:left}
+/* feedback: screenshot reali incorniciati */
+.shot{display:flex;flex-direction:column;align-items:center;gap:34px}
+.shot .lab{display:flex;align-items:center;gap:20px;font-weight:700;letter-spacing:.2em;font-size:34px;text-transform:uppercase;color:var(--bordeaux)}
+.shot .lab .st{color:var(--oroV);letter-spacing:5px;font-size:40px}
+.shotframe{width:946px;background:var(--cream);border-radius:42px;padding:36px;border:3px solid rgba(199,164,94,.6);
+  box-shadow:0 42px 96px -30px rgba(80,40,10,.55)}
+.shotframe img{width:100%;display:block;border-radius:18px;border:1px solid rgba(0,0,0,.06)}
 /* cta */
 .kwpill{display:inline-block;background:var(--cream);color:var(--bordeaux);border:5px solid var(--oro);border-radius:999px;
   padding:4px 66px 26px;font-size:150px;font-weight:800;letter-spacing:.01em;margin-top:18px;box-shadow:0 28px 66px -22px rgba(0,0,0,.5)}
@@ -51,7 +58,6 @@
   <!-- HOOK -->
   <div class="scene" id="s1">
     <div class="bg" style="background:radial-gradient(900px 820px at 50% 40%, #FCF7EE 0%, #F3E9D6 82%)"></div>
-    <div class="eyebrow" id="s1e" style="color:var(--bordeaux)">Content Creation</div>
     <div class="t" id="s1t" style="color:var(--ink)">Desideri creare</div>
     <div class="t" id="s1big" style="color:var(--bordeaux);font-size:220px;margin-top:8px">20-30</div>
     <div class="t" id="s1t2" style="color:var(--ink);font-size:84px;margin-top:4px">contenuti video</div>
@@ -61,7 +67,6 @@
   <!-- NOI: copioni + editing -->
   <div class="scene" id="noi">
     <div class="bg" style="background:radial-gradient(1000px 900px at 50% 40%, #96191A 0%, #780001 60%, #5c0001 100%)"></div>
-    <div class="eyebrow" style="color:var(--oroV)">a questo pensiamo noi</div>
     <div class="t" id="noit" style="color:var(--cream);font-size:112px">Ci pensiamo<br>noi.</div>
     <div class="lista" id="noil" style="color:var(--cream)">
       <div class="li"><span class="ck" style="background:var(--oroV);color:var(--ink)">✓</span>Scriviamo i copioni</div>
@@ -74,7 +79,7 @@
     <div class="bg" style="background:radial-gradient(900px 820px at 50% 42%, #FCF7EE 0%, #F3E9D6 80%)"></div>
     <div class="eyebrow" style="color:var(--bordeaux)">il tuo unico pensiero</div>
     <div class="t" id="tut" style="color:var(--ink)">Outfit e<br><span style="color:var(--bordeaux)">location.</span></div>
-    <div class="sub" id="tus" style="color:var(--ink2);font-weight:600">a tutto il resto pensiamo noi</div>
+    <div class="sub" id="tus" style="color:var(--ink2);font-weight:600">copioni, riprese e montaggio: inclusi</div>
   </div>
 
   <!-- FEEDBACK title -->
@@ -84,36 +89,30 @@
     <div class="t" id="fbtt" style="color:var(--ink);font-size:108px">Le parole di<br>chi l'ha fatto.</div>
   </div>
 
-  <!-- FEEDBACK 1 -->
+  <!-- FEEDBACK 1 (screenshot reale) -->
   <div class="scene" id="fb1">
     <div class="bg" style="background:radial-gradient(900px 820px at 50% 40%, #FCF7EE 0%, #F3E9D6 82%)"></div>
-    <div class="fbcard">
-      <div class="mark">&ldquo;</div>
-      <div class="fbtext">Ha compreso la mia <b>identità professionale</b> e il messaggio che voglio trasmettere. Ha mantenuto la mia <i>autenticità</i>, senza trasformarmi in un personaggio.</div>
-      <div class="fbstars">★★★★★</div>
-      <div class="fbby">— una cliente Marketing Verace</div>
+    <div class="shot">
+      <div class="lab"><span class="st">★★★★★</span> feedback reale</div>
+      <div class="shotframe"><img src="assets/fb1.jpg" alt="feedback"></div>
     </div>
   </div>
 
-  <!-- FEEDBACK 2 -->
+  <!-- FEEDBACK 2 (screenshot reale) -->
   <div class="scene" id="fb2">
     <div class="bg" style="background:radial-gradient(900px 820px at 50% 40%, #FCF7EE 0%, #F3E9D6 82%)"></div>
-    <div class="fbcard">
-      <div class="mark">&ldquo;</div>
-      <div class="fbtext">Mi ha accompagnata in ogni fase e aiutata a <b>raccontarmi senza snaturarmi</b>, facendomi sentire sempre <i>a mio agio</i>.</div>
-      <div class="fbstars">★★★★★</div>
-      <div class="fbby">— una cliente Marketing Verace</div>
+    <div class="shot">
+      <div class="lab"><span class="st">★★★★★</span> feedback reale</div>
+      <div class="shotframe"><img src="assets/fb2.jpg" alt="feedback"></div>
     </div>
   </div>
 
-  <!-- FEEDBACK 3 -->
+  <!-- FEEDBACK 3 (screenshot reale) -->
   <div class="scene" id="fb3">
     <div class="bg" style="background:radial-gradient(900px 820px at 50% 40%, #FCF7EE 0%, #F3E9D6 82%)"></div>
-    <div class="fbcard">
-      <div class="mark">&ldquo;</div>
-      <div class="fbtext">L'ho guardato, <b>mi piace tutto molto</b>. Mi ci rivedo, anche nel modo in cui è scritto, <i>non solo nel contenuto</i>.</div>
-      <div class="fbstars">★★★★★</div>
-      <div class="fbby">— una cliente Marketing Verace</div>
+    <div class="shot">
+      <div class="lab"><span class="st">★★★★★</span> feedback reale</div>
+      <div class="shotframe"><img src="assets/fb3.jpg" alt="feedback"></div>
     </div>
   </div>
 
@@ -151,16 +150,14 @@
 
   // HOOK
   scene('s1',0.2,2.5);
-  tl.fromTo('#s1e',{opacity:0,y:-14},{opacity:1,y:0,duration:.45},0.35);
-  tl.fromTo('#s1t',{opacity:0,y:22},{opacity:1,y:0,duration:.5,ease:'power3.out'},0.55);
+  tl.fromTo('#s1t',{opacity:0,y:22},{opacity:1,y:0,duration:.5,ease:'power3.out'},0.4);
   tl.fromTo('#s1big',{opacity:0,scale:.7},{opacity:1,scale:1,duration:.6,ease:'back.out(1.7)'},0.8);
   tl.fromTo('#s1t2',{opacity:0,y:16},{opacity:1,y:0,duration:.4},1.15);
   tl.fromTo('#s1s',{opacity:0,y:14},{opacity:1,y:0,duration:.45},1.4);
 
   // NOI
   scene('noi',2.55,5.1);
-  tl.fromTo('#noi .eyebrow',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},2.7);
-  tl.fromTo('#noit',{opacity:0,y:24},{opacity:1,y:0,duration:.55,ease:'power3.out'},2.85);
+  tl.fromTo('#noit',{opacity:0,y:24},{opacity:1,y:0,duration:.55,ease:'power3.out'},2.75);
   tl.fromTo('#noil .li',{opacity:0,x:-40},{opacity:1,x:0,duration:.45,stagger:.18,ease:'power2.out'},3.25);
 
   // TU
@@ -174,11 +171,11 @@
   tl.fromTo('#fbt .eyebrow',{opacity:0},{opacity:1,duration:.4},7.7);
   tl.fromTo('#fbtt',{opacity:0,scale:.9},{opacity:1,scale:1,duration:.5,ease:'back.out(1.5)'},7.85);
 
-  // FEEDBACK cards
-  [['fb1',8.95,12.0],['fb2',12.05,15.1],['fb3',15.15,18.2]].forEach(([id,ti,to])=>{
+  // FEEDBACK screenshot reali
+  [['fb1',8.95,12.25],['fb2',12.3,15.3],['fb3',15.35,18.1]].forEach(([id,ti,to])=>{
     scene(id,ti,to);
-    tl.fromTo('#'+id+' .fbcard',{opacity:0,y:60,scale:.94},{opacity:1,y:0,scale:1,duration:.55,ease:'back.out(1.4)'},ti+0.1);
-    tl.fromTo('#'+id+' .fbstars',{opacity:0,scale:.6},{opacity:1,scale:1,duration:.4,ease:'back.out(2)'},ti+0.5);
+    tl.fromTo('#'+id+' .lab',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},ti+0.1);
+    tl.fromTo('#'+id+' .shotframe',{opacity:0,y:60,scale:.94},{opacity:1,y:0,scale:1,duration:.55,ease:'back.out(1.3)'},ti+0.2);
   });
 
   // CTA
