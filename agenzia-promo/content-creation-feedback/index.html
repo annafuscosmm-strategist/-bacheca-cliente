@@ -119,7 +119,6 @@
   <!-- CTA -->
   <div class="scene" id="cta">
     <div class="bg" style="background:radial-gradient(1000px 900px at 50% 40%, #96191A 0%, #780001 60%, #5c0001 100%)"></div>
-    <div class="eyebrow" style="color:var(--oroV)">fissa il tuo shooting</div>
     <div class="t" id="ctat" style="color:var(--cream);font-size:96px">Commenta</div>
     <div class="kwpill" id="ctapill">CONTENT</div>
     <div class="sub" id="ctas" style="color:var(--cream);font-weight:600">e organizziamo il tuo shooting</div>
@@ -180,8 +179,7 @@
 
   // CTA
   scene('cta',18.25,21.7);
-  tl.fromTo('#cta .eyebrow',{opacity:0,y:-12},{opacity:1,y:0,duration:.4},18.45);
-  tl.fromTo('#ctat',{opacity:0,y:20},{opacity:1,y:0,duration:.5,ease:'power3.out'},18.6);
+  tl.fromTo('#ctat',{opacity:0,y:20},{opacity:1,y:0,duration:.5,ease:'power3.out'},18.5);
   tl.fromTo('#ctapill',{opacity:0,scale:.7},{opacity:1,scale:1,duration:.55,ease:'back.out(1.8)'},18.85);
   tl.to('#ctapill',{scale:1.05,duration:.5,yoyo:true,repeat:3,ease:'sine.inOut'},19.5);
   tl.fromTo('#ctas',{opacity:0,y:14},{opacity:1,y:0,duration:.45},19.2);
