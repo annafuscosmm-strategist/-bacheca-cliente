@@ -21,13 +21,17 @@ f=ImageFont.truetype(FD,48); t="Seguimi qui"
 tw=d.textlength(t,font=f); pw=tw+76; px=(W-pw)//2; py=cy-96
 d.rounded_rectangle([px,py,px+pw,py+74],radius=24,fill=BORD+(235,),outline=GOLD+(255,),width=4)
 d.text((px+38,py+8),t,font=f,fill=CREAM+(255,))
-# pill "LEGGI LA CAPTION" sotto
-f2=ImageFont.truetype(FD,54); t2="LEGGI LA CAPTION"
-tw2=d.textlength(t2,font=f2); pw2=tw2+96; px2=(W-pw2)//2; py2=cy+sh+34
+# pill caption (due righe) sotto
+f2=ImageFont.truetype(FD,48)
+l1="Nella caption te lo spiego"; l2="passo passo"
+w1=d.textlength(l1,font=f2); w2=d.textlength(l2,font=f2)
+lh=58; th=lh*2; tw2=max(w1,w2); pw2=int(tw2+90); ph2=int(th+40)
+px2=(W-pw2)//2; py2=cy+sh+34
 sl2=Image.new("RGBA",(W,H),(0,0,0,0))
-ImageDraw.Draw(sl2).rounded_rectangle([px2-4,py2+6,px2+pw2+4,py2+88+6],radius=30,fill=(0,0,0,130))
+ImageDraw.Draw(sl2).rounded_rectangle([px2-4,py2+6,px2+pw2+4,py2+ph2+6],radius=32,fill=(0,0,0,130))
 sl2=sl2.filter(ImageFilter.GaussianBlur(12)); canvas=Image.alpha_composite(canvas,sl2); d=ImageDraw.Draw(canvas)
-d.rounded_rectangle([px2,py2,px2+pw2,py2+88],radius=30,fill=GOLD+(255,),outline=CREAM+(230,),width=4)
-d.text((px2+48,py2+12),t2,font=f2,fill=BORD+(255,))
+d.rounded_rectangle([px2,py2,px2+pw2,py2+ph2],radius=32,fill=GOLD+(255,),outline=CREAM+(230,),width=4)
+d.text(((W-w1)//2,py2+16),l1,font=f2,fill=BORD+(255,))
+d.text(((W-w2)//2,py2+16+lh),l2,font=f2,fill=BORD+(255,))
 canvas.save("g15/assets/follow.png")
 print("box g15: card",cy,cy+sh," caption_pill_y",py2)
