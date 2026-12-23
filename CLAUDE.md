@@ -9,6 +9,9 @@
 ## Editing reel parlati
 - Per montare i **reel parlati** (persona che parla a camera) segui la scheda stile in **`monta-reel-stile/editing-reel-parlati.md`** (ispirazione: @noemiimazzeo, @promptalluso). In sintesi: titolo-hook grande in alto che resta + riga in corsivo **oro** tra parentesi (ironica) + sottotitoli parola-per-parola con box sulla parola chiave + overlay (screenshot/mockup/numeri animati) + ritmo serrato senza tempi morti + CTA keyword + logo finale. **Sempre nei colori di Anna.**
 
+## Stile "cozy/soft" (ispirazione @authenticallynana)
+- Per i reel in stile **soft/clean-girl** segui la scheda in **`monta-reel-stile/editing-reel-nana.md`** (ispirazione: @authenticallynana / Naira Noori). In sintesi: ambiente caldo e curato + **titoli serif enormi con forte contrasto di dimensioni** (una parola/numero gigante) + accento corsivo oro + **mockup telefono "dashboard"** con card nei suoi colori (crema + oro/rosino/bordeaux, mai pastelli né nero) + sottotitoli parola-per-parola con box + ritmo calmo ma senza vuoti + CTA keyword + logo finale. **Sempre nei colori di Anna, testi in italiano.**
+
 ## Reel grafici / referenze
 - **Regola fissa:** ogni volta che Anna manda un reel/una referenza da replicare, ricrealo **sempre nei suoi colori** (panna/crema `#F3E9D6`/`#FCF7EE`, inchiostro `#2B2724`, oro `#C7A45E`, rosino `#A8636A`, rosso/bordeaux `#780001`) — mai nei colori della referenza. Il "suo rosso" è il **bordeaux scuro `#780001`** (dal logo), non un rosso acceso. Riprendi struttura, ritmo ed elementi, ma traduci la palette nella sua. I testi vanno in italiano.
 - Elementi partenopei da riusare quando ha senso: sirena/Partenope, peperoncini portafortuna.
