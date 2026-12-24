@@ -1,6 +1,6 @@
 # Piano Marketing 2027 — Anna Fusco
 
-**Versione:** v2
+**Versione:** v3
 **Data:** 2026-12-24
 **Obiettivo:** arrivare a **5.000 €/mese di GUADAGNO netto** (non di fatturato), con **meno clienti ma più margine**, e una pianificazione che copra i **periodi di down (luglio-agosto e dicembre)**.
 **Contesto di riferimento:** `.agents/product-marketing.md` (posizionamento, ICP, voce, prezzi).
@@ -71,14 +71,18 @@ Questo è il vincolo che guida tutto: **5.000 € netti in tasca** al mese, con 
 **La formula:** `fatturato necessario = 5.000 € ÷ margine netto`
 dove il margine netto è ciò che resta dopo **tasse + contributi** (nuovo regime 2027) + **costi** (compagno, tool, trasferte).
 
-⚠️ Non conosco ancora i tuoi costi reali né il regime esatto, quindi non posso fissare il numero. Scenari:
-| Se il tuo margine netto è… | Fatturato necessario per 5k netti |
-|---|---|
-| 70% | ~7.150 €/mese |
-| 65% | ~7.700 €/mese |
-| 60% | ~8.300 €/mese |
+**Il tuo margine, calcolato** (regime **forfettario**; imposta sostitutiva che passa dal 5% al **15%**; INPS Gestione Separata ~26% sul reddito imponibile; costi operativi minimi; il compagno **non è un costo** ora, è supporto):
 
-> **Prima mossa (§9): calcolare il tuo margine reale.** Senza, "5k netti" è un desiderio, non un obiettivo. È il dato che trasforma il piano da teorico a esecutivo.
+Nel forfettario tasse e contributi si pagano sul *reddito imponibile* = fatturato × **coefficiente di redditività** (dipende dal codice ATECO):
+| Coefficiente ATECO | Prelievo (imposta 15% + INPS ~26%) | Margine netto | Fatturato per 5k netti |
+|---|---|---|---|
+| 78% (servizi professionali) | ~32% | ~68% | **~7.500 €/mese** |
+| 67% (altre attività) | ~27,5% | ~72,5% | **~7.050 €/mese** |
+
+Costi operativi reali bassissimi: Claude ~100 € + CapCut 12 € + Canva ~2,4 € = **~115 €/mese** (nel forfettario non si deducono, ma restano cassa che esce). Le **trasferte** diventano solo quelle dei clienti content che scelgono le riprese in loco → vanno **prezzate a parte** nel servizio, non sono un costo fisso tuo.
+
+> ⚠️ Unica variabile rimasta: il tuo **coefficiente ATECO** (67% o 78%). Dimmi il codice e fisso il numero esatto. In ogni caso il target è **~7.000–7.500 € di fatturato/mese**.
+> 💡 Disciplina di cassa: accantona **~30-32% di ogni incasso** per tasse + INPS. Il "guadagno" è ciò che resta dopo — non spenderlo prima.
 
 **Il modello a poche caselle premium + scalabile** (esempio a margine 65%, target ~7.700 € fatturato):
 | Cassaforte | Composizione | €/mese |
@@ -86,8 +90,8 @@ dove il margine netto è ciò che resta dopo **tasse + contributi** (nuovo regim
 | 1. Gestione premium | 3 clienti × 1.200 € | 3.600 |
 | 2. Content | 2 sessioni × 1.100 € (punta alta) | 2.200 |
 | 3. Percorso (semestrale) | 1 attivo × 3.500 € ÷ 6 | ~580 |
-| 4. Scalabile (corso/mini-program) | media mensile, concentrata nei down | ~800–1.300 |
-| **Totale** | | **~7.200–7.700** → **~4.700–5.000 netti** |
+| 4. Scalabile (mini-program **già pronti**) | media mensile, concentrata nei down | ~800–1.300 |
+| **Totale** | | **~7.200–7.700** → **~4.900–5.400 netti** (a margine 68–72,5%) |
 
 Il floor da agenzia (250 €) è extra, non contato: cuscinetto.
 
@@ -104,7 +108,7 @@ Il floor da agenzia (250 €) è extra, non contato: cuscinetto.
 4. **Porta la gestione a 3 clienti premium** (bucket 1 → ~3.600 €).
 5. **Vendi poche sessioni content ben pagate** (bucket 2), non tante a prezzo medio.
 6. **Tieni 1 percorso sempre attivo** (bucket 3), con l'offerta rivista (§6).
-7. **Costruisci 1 prodotto scalabile** (bucket 4) da vendere tutto l'anno e spingere nei down.
+7. **Impacchetta e prezza i mini-program già pronti** (bucket 4): sono già registrati, quindi è lavoro di *packaging e vendita*, non di produzione. Vendili tutto l'anno e spingili nei down.
 
 **Ramp onesto (verso ~7.700 € fatturato / ~5k netti):**
 | Periodo | Mosse | Run-rate fatturato obiettivo |
@@ -124,7 +128,7 @@ Il floor da agenzia (250 €) è extra, non contato: cuscinetto.
 - Gestione multicanale (IG+FB+TikTok **+ funnel**): punta a **1.000–1.200 €/mese**, max 3 clienti premium.
 - Content creation (giornata reel in loco): **700–1.200 €** → lavora sulla **punta alta** e prezza la trasferta a parte. *La giornata in loco è un giorno intero + editing: è il servizio più time-heavy, quindi o lo paghi caro o ne fai poco.*
 - Percorso 6 mesi: **3.500 €**; crea il **3 mesi** come porta d'ingresso (mai venduto, vedi §6).
-- **Prodotto scalabile** (corso "Da 0 a contenuti" rivisto + mini-program): è il quarto bucket. Rivedi il prezzo (~200 € oggi non rende) e trattalo come **leva di margine e arma anti-down**, non come ripiego.
+- **Prodotto scalabile** = i **mini-program già registrati** (+ corso "Da 0 a contenuti" rivisto): è il quarto bucket, e il bello è che **esiste già**. Serve solo impacchettarlo, dargli un prezzo sensato e una pagina di vendita. Trattalo come **leva di margine e arma anti-down**, non come ripiego.
 
 **Mosse di pricing:**
 - **Clienti esistenti al rinnovo:** reprezza, non svendere la fedeltà. Al cliente a 600 € presenti il nuovo valore (ora include il funnel multicanale), non ti scusi per il prezzo.
@@ -177,7 +181,7 @@ Hai venduto pochissimi percorsi e lo attribuisci a te. Ipotesi da verificare: of
 | **Feb** | Content | 🚀 **Lancio #1 — "Giornata Content"** (pacchetto premium, 2 slot/mese) |
 | **Mar** | Repricing + acquisizione | Reprezza cliente 600→900 al rinnovo; spinta nuovo anno |
 | **Apr** | Percorso | 🚀 **Lancio #2 — Percorso 1:1 rivisto** (3 e 6 mesi, posti limitati) |
-| **Mag** | Gestione + prodotto | Chiudi il 3° cliente premium; **costruisci il prodotto scalabile** (corso/mini-program rivisto) |
+| **Mag** | Gestione + prodotto | Chiudi il 3° cliente premium; **impacchetta e metti in vendita i mini-program già pronti** (pagina + prezzo) |
 | **Giu** | Pre-estate | 🚀 **Lancio #3 — "Pacchetto Estate"** (pre-vende lug-ago); **banca** i tuoi contenuti per lug-ago |
 | **Lug** | Consegna + scalabile | Eroga il pre-venduto; inizia a vendere il **mini-program** (ciò che in questi mesi si compra) |
 | **Ago** | 🔻 DOWN | Vendi **scalabile/mini-program**; contenuto bancato ti tiene visibile; lavora su funnel e lista email |
@@ -195,7 +199,8 @@ Cinque lanci, due dei quali (giugno, novembre) esistono *solo* per pre-empire i 
 Owner: **A** = Anna · **C** = Compagno (copy + correzione).
 
 **Settimane 1–2 — Sblocco**
-- [ ] A — **Calcola il margine netto reale** (tasse + contributi del nuovo regime + costi: compagno, tool, trasferte). È il dato che fissa il vero target di fatturato (§4). *Prima mossa di tutte.*
+- [ ] A — **Conferma il coefficiente ATECO** (67% o 78%) e blocca il target di fatturato (~7.000–7.500 € → 5k netti, §4). Imposta la **disciplina di cassa**: accantona ~30-32% di ogni incasso.
+- [ ] A — **Impacchetta i mini-program già pronti** (prezzo + breve pagina di vendita): sono già registrati, è una vittoria rapida e la tua arma anti-down.
 - [ ] A — Fissa data di uscita da Doc Leone + piano di handoff pulito (non bruciare il rapporto).
 - [ ] A — Finalizza il listino 2027 scritto, verso l'alto della fascia (gestione/content/percorso 3-6 mesi/scalabile).
 - [ ] A+C — Imposta il sistema di *batching* dei tuoi contenuti (giornata fissa/mese).
@@ -237,17 +242,20 @@ Owner: **A** = Anna · **C** = Compagno (copy + correzione).
 - ✅ Down = **lato domanda**: a lug-ago e dic le persone non iniziano gestioni/percorsi; si vendono solo mini-program → §7 aggiornata.
 - ✅ Lista email: **esiste ma piccola** (pulizia dopo cambio nicchia) → farla crescere, priorità Q1.
 - ✅ Target = **5k di guadagno netto**, con meno clienti e più margine → §4 riscritta.
+- ✅ Regime **forfettario**, imposta 5% → **15%**; INPS Gestione Separata ~26%; margine ~68-72,5% → target **~7.000–7.500 € fatturato/mese**.
+- ✅ **Compagno = supporto, non costo** (al momento non lavora; prendere più clienti gli dà un ruolo). N.B.: è capacità *situazionale* — se trova un impiego, la capacità cala: non costruire il piano assumendolo per sempre.
+- ✅ Costi mensili reali: ~115 € (Claude + CapCut + Canva). Trasferte solo content, da prezzare a parte.
+- ✅ **Mini-program già pronti e registrati** → bucket 4 è deploy, non build.
 
 **Ancora da confermare (⚠️ alto impatto):**
-1. **Margine netto reale** — tasse + contributi (nuovo regime 2027) + costi (compagno, tool, trasferte). **È il dato che fissa il target di fatturato.** Senza, i 7.150/7.700/8.300 € sono solo scenari. → prima mossa in §9.
+1. **Coefficiente ATECO** (67% o 78%) — ultima variabile per fissare il target esatto di fatturato (§4).
 2. **Valore mensile di Assofram** — per completare la matematica del bucket content.
-3. **Ore/settimana per il tuo marketing** — quanto tempo *tuo* al netto dei clienti? Dimensiona cadenza contenuti e costruzione del prodotto scalabile.
-4. **Quale prodotto scalabile** — rilanciare il corso "Da 0 a contenuti" o sistematizzare i mini-program già venduti? Serve per il bucket 4.
-5. **Causa dell'"autosabotaggio" percorsi** — offerta? scadenza? posti? presentazione del prezzo?
-6. **Il compagno è un costo o una collaborazione?** — incide sul margine netto del punto 1.
+3. **Ore/settimana per il tuo marketing** — quanto tempo *tuo* al netto dei clienti? Dimensiona la cadenza contenuti.
+4. **Causa dell'"autosabotaggio" percorsi** — offerta? scadenza? posti? presentazione del prezzo?
 
 ---
 
 ## Changelog
+- v3 (2026-12-24) — Margine calcolato (forfettario 15% + INPS ~26%, margine ~68-72,5% → target ~7.000–7.500 € fatturato); compagno = supporto non costo (situazionale); costi reali ~115 €/mese; mini-program già pronti → bucket 4 da impacchettare non costruire; aggiornati §4, §5, §8, §9, §11.
 - v2 (2026-12-24) — Revisione dopo chiarimenti: target = **5k di guadagno netto** (non fatturato) → §4 riscritta con formula margine e modello a 4 bucket (aggiunto strato scalabile); down = lato domanda → §7 riscritta (vendi scalabile durante, pre-vendi prima, niente forzature); lista email esiste ma piccola; calcolo margine come prima mossa dei 90 giorni; prezzi spinti verso l'alto della fascia.
 - v1 (2026-12-24) — Piano annuale iniziale: modello a 3 casseforti verso 5k/mese fatturato, taglio Doc Leone, repricing, calendario 2027 con 5 lanci, strategia anti-down, roadmap 90 giorni. Basato su intervista + `product-marketing.md` v3.

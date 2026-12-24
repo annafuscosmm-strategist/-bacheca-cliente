@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v5
+**Document version:** v6
 **Last updated:** 2026-12-24
 
 > Nota: le sezioni contrassegnate con **⚠️ DA CONFERMARE** sono state dedotte dal portfolio
@@ -180,7 +180,10 @@ Dalle recensioni emergono inoltre: capacità di capire la persona, qualità cost
 **Current metrics:** Fatturato ~2.000 €/mese (ora poco sotto; lordo, non guadagno). **Periodi di down: luglio-agosto e dicembre** — è la **domanda a mancare** (le persone non iniziano gestioni/percorsi in quei mesi; si vendono solo mini-program). Anna non vuole forzare la vendita ("fumo negli occhi").
 **Lista email:** esiste ma **piccola** — pulizia dopo cambio nicchia negli anni; da far crescere (usa MailerLite).
 **Clienti/incarichi attuali (dic 2026):** 1 gestione social a 600 €/mese (rinnova a marzo → da reprezzare); Doc Leone gestione conto terzi 350 €/mese (**da eliminare**: 3-4 giornate in sede/mese, troppo lavoro operativo per il margine); agenzia come project manager 250 €/mese (floor stabile); Assofram content creation (dal nov. 2026, importo ⚠️ da confermare).
-**Capacità:** Anna + **compagno** a supporto su copywriting e correzione contenuti.
+**Capacità:** Anna + **compagno** a supporto su copywriting e correzione contenuti (al momento non lavora → non è un costo ma capacità situazionale).
+**Regime fiscale:** forfettario, imposta sostitutiva dal 5% al **15%** nel 2027; INPS Gestione Separata ~26%; margine netto stimato ~68-72,5% → per 5k netti servono **~7.000–7.500 € fatturato/mese**. ⚠️ Coefficiente ATECO (67/78%) da confermare.
+**Costi mensili:** ~115 € (Claude ~100 € + CapCut 12 € + Canva ~2,4 €). Trasferte solo per content in loco, da prezzare a parte.
+**Prodotti scalabili:** diversi **mini-program già pronti e registrati** (da impacchettare/prezzare) — bucket di margine e arma anti-down.
 **Piano operativo 2027:** vedi `.agents/piano-marketing-2027.md`.
 ⚠️ Tasso di chiusura dalle call conoscitive: DA CONFERMARE.
 
@@ -201,6 +204,7 @@ Non applicabile al momento — Anna non ha dichiarato di gestire ads a pagamento
 
 ## Changelog
 *Più recenti in alto. Una riga per revisione: cosa è cambiato e perché.*
+- v6 (2026-12-24) — Aggiunti regime forfettario (5%→15%, margine ~68-72,5%, target ~7-7,5k fatturato), costi reali (~115 €/mese), compagno non è un costo, mini-program già pronti.
 - v5 (2026-12-24) — Corretto l'obiettivo: 5k/mese di **guadagno netto** (non fatturato), meno clienti più margine. Down = lato domanda (lug-ago + dic, si vendono solo mini-program). Aggiunta lista email (piccola, post cambio nicchia). Aggiornati 2 learning.
 - v4 (2026-12-24) — Aggiunti clienti/incarichi attuali (gestione 600€ da reprezzare, Doc Leone da eliminare, PM 250€, Assofram), capacità (compagno su copy), e link al nuovo Piano Marketing 2027.
 - v3 (2026-12-24) — Completate Brand Values (5 valori veri con costo ed enforcement), Brand Voice (registro colloquiale, tu/lei, parole da evitare) e Goals (obiettivo 5k/mese, max 3 clienti gestione con funnel, periodi di down dic/ago). Gestione multicanale include funnel multicanale. Aggiunti 3 learning (obiettivo fatturato, stagionalità, autosabotaggio percorsi).
