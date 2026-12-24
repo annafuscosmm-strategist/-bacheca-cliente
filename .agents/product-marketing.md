@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v1
+**Document version:** v2
 **Last updated:** 2026-12-24
 
 > Nota: le sezioni contrassegnate con **⚠️ DA CONFERMARE** sono state dedotte dal portfolio
@@ -21,7 +21,7 @@
 | Content creation (giornata reel) | 700 – 1.200 € | variabile in base alle trasferte; 20–30 reel girati in loco, editati e consegnati |
 | Percorso one to one 6 mesi | 3.500 € | il servizio **meno** venduto |
 | Percorso one to one 3 mesi | — | mai venduto finora |
-| Piccolo corso (base) per chi è agli inizi | ⚠️ DA CONFERMARE (prezzo) | presentato in call a chi ha budget contenuto |
+| Corso base "Da 0 a contenuti" | ~200 € | per chi è agli inizi; venduto poco, non è una fonte di reddito; prezzo cambiato più volte — **da rivedere** |
 
 **Brand / contatti:** Napoli · sul campo dal 2020 · email annafusco.smm@gmail.com · IG @annafusco_strategist · FB AnnaFuscostrategist · TikTok @annafusco_strategist · annafusco.com
 
@@ -68,22 +68,26 @@
 - Approccio napoletano: dritta al punto, chiara, senza tecnicismi.
 **How we do it differently:** Lavora prima su offerta/target/strategia, poi su contenuti e canali (social + email + lead gen), con report ogni 2–3 mesi. Versione ibrida: gestisce e intanto insegna.
 **Why that's better:** La cliente non compra "post", compra un sistema che porta clienti in modo costante e che può continuare da sola.
-**Why customers choose us:** ⚠️ DA CONFERMARE con parole esatte delle clienti al momento della scelta. Dalle recensioni emerge: capacità di capire la persona, qualità costante dei contenuti, affidabilità, chiarezza senza tecnicismi.
+**Why customers choose us:** Tre motivi ricorrenti, dichiarati da Anna:
+1. Vogliono **delegare** la comunicazione.
+2. Arrivano quasi sempre per **passaparola**.
+3. "Sanno che sono brava **e costo poco**." → ⚠️ **Leva da ribaltare:** oggi vince spesso il prezzo basso, non il valore. Con i prezzi 2027 il posizionamento deve spostarsi su competenze trasversali e sistema/risultati, non sull'essere "economica".
+Dalle recensioni emergono inoltre: capacità di capire la persona, qualità costante dei contenuti, affidabilità, chiarezza senza tecnicismi.
 
 ## Objections
 | Objection | Response |
 |-----------|----------|
-| "Ho un budget contenuto / sono agli inizi" | Call gratuita per venire incontro al budget; piccolo corso base per chi parte |
-| ⚠️ "Costa troppo" (DA CONFERMARE) | — |
-| ⚠️ "Temo di snaturarmi / di diventare un personaggio" (dedotta dalle recensioni) | Il metodo parte dall'ascolto dell'identità; la cliente si racconta senza recitare |
+| "Ho un budget contenuto / sono agli inizi" | Call gratuita per venire incontro al budget; corso base "Da 0 a contenuti" per chi parte |
+| "Costa troppo" | Arriva **soprattutto da chi parte con poco budget**. Segnale di cliente non in target per i servizi principali: dirottare su corso base / call, non scontare il servizio |
+| "Temo di snaturarmi / di diventare un personaggio" (dedotta dalle recensioni) | Il metodo parte dall'ascolto dell'identità; la cliente si racconta senza recitare |
 
-**Anti-persona:** ⚠️ DA CONFERMARE. Ipotesi: chi cerca solo "qualche post a basso costo" senza voler lavorare su strategia e offerta; chi non ha un'attività avviata né clienti paganti (per il percorso 1:1); chi non vuole mostrarsi/registrare contenuti.
+**Anti-persona:** Clienti **tossiche e manipolative**, che chiedono molto più di quanto concordato (scope creep), prive di empatia; e chi **non ha budget ma pretende miracoli**. Non sono clienti giuste.
 
 ## Switching Dynamics
 **Push:** Non ho tempo di fare contenuti; faccio tutto da sola e mi pesa; il profilo cresce poco e porta poche vendite.
-**Pull:** Delegare a qualcuno che capisce la mia identità; un sistema che porta clienti anche quando stacco; risultati concreti (lead, appuntamenti, vendite).
+**Pull:** Delegare a qualcuno che capisce la mia identità; il passaparola di chi si è trovata bene; un sistema che porta clienti anche quando stacco; risultati concreti (lead, appuntamenti, vendite).
 **Habit:** Me li gestisco io "alla meglio" tra un cliente e l'altro.
-**Anxiety:** Paura di essere snaturata, di perdere il controllo della propria voce, dubbio sul budget/ritorno. ⚠️ Altre ansie DA CONFERMARE.
+**Anxiety:** Paura di essere snaturata, di perdere il controllo della propria voce, dubbio sul budget/ritorno. L'obiezione prezzo arriva soprattutto da chi parte con poco budget.
 
 ## Customer Language
 **How they describe the problem:**
@@ -174,9 +178,12 @@ Non applicabile al momento — Anna non ha dichiarato di gestire ads a pagamento
 *Decisioni e lezioni testate. Più recenti in alto. Tenere ~20 voci attive.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
+| 2026-12-24 | Le clienti arrivano per passaparola e spesso scelgono Anna perché "brava e costa poco": il prezzo basso, non il valore, è oggi la leva principale → da ribaltare con i prezzi 2027 e un posizionamento sulle competenze trasversali | Dichiarato da Anna in intervista | posizionamento, pricing, copy | active |
+| 2026-12-24 | L'obiezione "costa troppo" arriva soprattutto da chi parte con poco budget: trattarla come segnale di cliente fuori target, non scontare il servizio | Dichiarato da Anna in intervista | vendita, pricing, anti-persona | active |
 | 2026-12-24 | Il percorso di affiancamento 1:1 è il servizio che vende meno; il forte sono gestione + content creation | Dichiarato da Anna in intervista | offerta, vendita, pricing | active |
 | 2026-12-24 | Un reel funziona per "la risorsa giusta alla persona giusta", non per l'audio: tolto l'audio continuava a portare contatti | Caso Marianna Noascone | content, reels | watch |
 
 ## Changelog
 *Più recenti in alto. Una riga per revisione: cosa è cambiato e perché.*
+- v2 (2026-12-24) — Completate Differentiation (perché scelgono: delega, passaparola, prezzo basso da ribaltare), Objections, Anti-persona (clienti tossiche/scope creep/senza budget), prezzo corso base ("Da 0 a contenuti", ~200€). Aggiunti 2 learning su posizionamento-prezzo.
 - v1 (2026-12-24) — Contesto iniziale da intervista (cosa vende, chi compra, prezzi 2027, concorrenti, differenziazione) arricchito con casi studio, recensioni e metodo "Marketing Verace" dal portfolio annafusco.com. Diverse sezioni marcate DA CONFERMARE.
