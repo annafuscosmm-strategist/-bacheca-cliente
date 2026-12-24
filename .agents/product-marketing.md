@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v3
+**Document version:** v4
 **Last updated:** 2026-12-24
 
 > Nota: le sezioni contrassegnate con **⚠️ DA CONFERMARE** sono state dedotte dal portfolio
@@ -177,7 +177,11 @@ Dalle recensioni emergono inoltre: capacità di capire la persona, qualità cost
 **Business goal (2027):** Darsi valore = **alzare i prezzi** su tutti i servizi (gestione, content, percorsi) e arrivare ad almeno **5.000 € di fatturato/mese** (oggi ~2.000–2.200 €, a volte sotto; è fatturato lordo, non guadagno). Comunicazione **costante anche nei periodi di down**, con **periodi strategici** pianificati su cui spingere.
 **Capacità target:** max **3 clienti in gestione** a prezzo alto (la gestione multicanale include la creazione di un **funnel multicanale**, non solo i contenuti); spingere la **content creation** (già una buona entrata) a prezzo più alto; rilanciare i **percorsi 1:1**, venduti pochi finora ("forse mi sono autosabotata").
 **Conversion action:** Prenotare la **call conoscitiva gratuita** su Calendly.
-**Current metrics:** Fatturato ~2.000 €/mese (ora poco sotto). **Periodi di down: dicembre e agosto**, in cui tende a perdere clienti. ⚠️ Tasso di chiusura dalle call conoscitive: DA CONFERMARE.
+**Current metrics:** Fatturato ~2.000 €/mese (ora poco sotto; lordo, non guadagno). **Periodi di down: dicembre e agosto**, in cui tende a perdere clienti.
+**Clienti/incarichi attuali (dic 2026):** 1 gestione social a 600 €/mese (rinnova a marzo → da reprezzare); Doc Leone gestione conto terzi 350 €/mese (**da eliminare**: 3-4 giornate in sede/mese, troppo lavoro operativo per il margine); agenzia come project manager 250 €/mese (floor stabile); Assofram content creation (dal nov. 2026, importo ⚠️ da confermare).
+**Capacità:** Anna + **compagno** a supporto su copywriting e correzione contenuti.
+**Piano operativo 2027:** vedi `.agents/piano-marketing-2027.md`.
+⚠️ Tasso di chiusura dalle call conoscitive: DA CONFERMARE.
 
 ## Paid Ads (optional)
 Non applicabile al momento — Anna non ha dichiarato di gestire ads a pagamento per sé. ⚠️ Aggiornare se/quando partono.
@@ -196,6 +200,7 @@ Non applicabile al momento — Anna non ha dichiarato di gestire ads a pagamento
 
 ## Changelog
 *Più recenti in alto. Una riga per revisione: cosa è cambiato e perché.*
+- v4 (2026-12-24) — Aggiunti clienti/incarichi attuali (gestione 600€ da reprezzare, Doc Leone da eliminare, PM 250€, Assofram), capacità (compagno su copy), e link al nuovo Piano Marketing 2027.
 - v3 (2026-12-24) — Completate Brand Values (5 valori veri con costo ed enforcement), Brand Voice (registro colloquiale, tu/lei, parole da evitare) e Goals (obiettivo 5k/mese, max 3 clienti gestione con funnel, periodi di down dic/ago). Gestione multicanale include funnel multicanale. Aggiunti 3 learning (obiettivo fatturato, stagionalità, autosabotaggio percorsi).
 - v2 (2026-12-24) — Completate Differentiation (perché scelgono: delega, passaparola, prezzo basso da ribaltare), Objections, Anti-persona (clienti tossiche/scope creep/senza budget), prezzo corso base ("Da 0 a contenuti", ~200€). Aggiunti 2 learning su posizionamento-prezzo.
 - v1 (2026-12-24) — Contesto iniziale da intervista (cosa vende, chi compra, prezzi 2027, concorrenti, differenziazione) arricchito con casi studio, recensioni e metodo "Marketing Verace" dal portfolio annafusco.com. Diverse sezioni marcate DA CONFERMARE.
