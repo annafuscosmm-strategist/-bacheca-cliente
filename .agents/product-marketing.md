@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v2
+**Document version:** v3
 **Last updated:** 2026-12-24
 
 > Nota: le sezioni contrassegnate con **⚠️ DA CONFERMARE** sono state dedotte dal portfolio
@@ -17,7 +17,7 @@
 **Prezzi (dal 2027, con cambio di regime fiscale):**
 | Servizio | Prezzo | Note |
 |----------|--------|------|
-| Gestione social multicanale | 800 – 1.000 € / mese | IG + FB + TikTok |
+| Gestione social multicanale | 800 – 1.000 € / mese | IG + FB + TikTok **+ funnel multicanale** (non solo contenuti). Target: max 3 clienti a prezzo alto |
 | Content creation (giornata reel) | 700 – 1.200 € | variabile in base alle trasferte; 20–30 reel girati in loco, editati e consegnati |
 | Percorso one to one 6 mesi | 3.500 € | il servizio **meno** venduto |
 | Percorso one to one 3 mesi | — | mai venduto finora |
@@ -101,7 +101,7 @@ Dalle recensioni emergono inoltre: capacità di capire la persona, qualità cost
 - "È chiara, non si nasconde dietro a tecnicismi e fiumi di parole." — Valentina Vichi
 - "Piena di idee creative e dalle molteplici capacità. Le ho dato completamente carta bianca con estrema fiducia e non me ne sono pentito." — Giuseppe Talarico
 **Words to use:** sistema, Marketing Verace, multicanalità, identità, senza snaturarti, chiara/dritta al punto, lead, agenda piena, clienti allineate, high ticket.
-**Words to avoid:** ⚠️ DA CONFERMARE. Ipotesi dalle recensioni: tecnicismi, "fiumi di parole", messaggi sensazionalistici.
+**Words to avoid:** tecnicismi e "fiumi di parole"; toni e promesse sensazionalistiche. (Confermato da Anna + recensioni.)
 **Glossary:**
 | Term | Meaning |
 |------|---------|
@@ -110,29 +110,33 @@ Dalle recensioni emergono inoltre: capacità di capire la persona, qualità cost
 | Percorso ibrido | Anna gestisce i canali e intanto insegna alla cliente a farlo |
 
 ## Brand Values
-> ⚠️ Proposte da confermare. Il *costo* e il *dove è applicato* vanno completati da Anna (la skill vieta di inventarli).
 
-**1. Capisco chi ho davanti prima di scrivere una parola.**
-*Means:* Parto dalla tua identità, non da un template.
-*Costs us:* ⚠️ DA CONFERMARE (es. onboarding e ascolto che allungano l'avvio?).
+**1. Lavoro solo con chi investe davvero.**
+*Significa:* se capisco che vuoi spendere pochissimo, non parto — a volte non preparo nemmeno il preventivo.
+*Costa:* fatturato immediato e volume di clienti.
 
-**2. Niente tecnicismi, dritta al punto.**
-*Means:* Ti spiego tutto in modo chiaro, senza fiumi di parole.
-*Costs us:* ⚠️ DA CONFERMARE.
+**2. Il contratto è il contratto.**
+*Significa:* le modifiche concordate sono quelle (max 3 da contratto); oltre quelle non è "ancora un ritocco", è un altro lavoro.
+*Costa:* dover dire di no e reggere la tensione con chi vorrebbe modifiche infinite.
 
-**3. Costruisco sistemi, non post.**
-*Means:* Lavoro su offerta, target e strategia, non solo sui contenuti.
-*Costs us:* ⚠️ DA CONFERMARE (es. rifiuto clienti che vogliono solo "qualche post"?).
+**3. Ci metto la presenza.**
+*Significa:* vengo in loco a girare i tuoi contenuti — ci metto corpo, voce e un'intera giornata.
+*Costa:* una giornata piena di lavoro per ogni sessione content (più l'editing dopo) — ed è il motivo per cui il servizio deve costare di più.
 
-**4. Te lo lascio in mano.**
-*Means:* Ti insegno a rifarlo da sola, non ti rendo dipendente da me.
-*Costs us:* ⚠️ DA CONFERMARE (rinuncia a parte della retention?).
+**4. Capisco chi ho davanti prima di scrivere una parola.**
+*Significa:* parto dalla tua identità, ti faccio raccontare senza snaturarti.
+*Costa:* tempo di ascolto e onboarding prima ancora di produrre.
 
 **5. Comunicazione corretta, mai sensazionalistica.**
-*Means:* Rispetto la correttezza (anche scientifica) del tuo messaggio.
-*Costs us:* ⚠️ DA CONFERMARE.
+*Significa:* niente promesse gonfiate o messaggi acchiappa-click solo perché "funzionano".
+*Costa:* rinuncio alla scorciatoia del contenuto facile che farebbe numeri ma tradirebbe il messaggio. ⚠️ Confermare con Anna se è davvero un valore su cui ha detto di no.
 
-**Where each one is enforced:** ⚠️ DA COMPLETARE (codice/documento/feature rifiutata).
+**Dove ciascuno è applicato:**
+1. Scelta clienti: preventivo rifiutato a chi ha budget troppo basso.
+2. Contratto: clausola "max 3 modifiche".
+3. Servizio content: giornata in loco inclusa nel prezzo (da rivedere al rialzo).
+4. Metodo Marketing Verace: fase di onboarding/analisi prima dei contenuti.
+5. ⚠️ DA CONFERMARE.
 
 ## Brand Voice
 | Attribute | Means | Doesn't mean | Example line |
@@ -142,9 +146,12 @@ Dalle recensioni emergono inoltre: capacità di capire la persona, qualità cost
 | Calda / empatica | Mette a proprio agio | Sdolcinata | "facendomi sentire sempre a mio agio" |
 | Concreta | Parla di risultati e sistemi | Promesse vaghe | "Costruisco sistemi che si tengono." |
 
-**Tone by context:** ⚠️ DA CONFERMARE (support, launch, errori, vendita, social).
+**Registro:** professionale ma **colloquiale** — non "amichevole" di maniera, ma caldo e simpatico. È una cosa che le clienti apprezzano apertamente.
+**Tu / Lei:** del **tu** nei contenuti; del **lei** nelle email a freddo, che poi scivola naturalmente nel tu.
+**Emoji:** ⚠️ DA CONFERMARE (nel portfolio compaiono emoji nelle testimonianze delle clienti, non è detto siano nella voce di Anna).
+**Tone by context:** base — vendita/email a freddo più misurata (lei → tu); social e contenuti caldi, diretti, colloquiali. ⚠️ Affinare support/errori/lancio.
 **Terms we own:** "Marketing Verace", "Non gestisco profili, costruisco sistemi che si tengono".
-**Never use (and why):** ⚠️ DA CONFERMARE.
+**Never use (and why):** tecnicismi e "fiumi di parole" (le clienti la scelgono perché è chiara); toni sensazionalistici e promesse gonfiate. ⚠️ Altre parole-tabù da aggiungere.
 
 ## Proof Points
 **Metrics (dai casi studio del portfolio):**
@@ -167,9 +174,10 @@ Dalle recensioni emergono inoltre: capacità di capire la persona, qualità cost
 | Affidabile, qualità costante | recensioni Di Febo, Colombo |
 
 ## Goals
-**Business goal:** ⚠️ DA CONFERMARE (es. aumentare il numero di clienti in gestione multicanale ai nuovi prezzi 2027).
+**Business goal (2027):** Darsi valore = **alzare i prezzi** su tutti i servizi (gestione, content, percorsi) e arrivare ad almeno **5.000 € di fatturato/mese** (oggi ~2.000–2.200 €, a volte sotto; è fatturato lordo, non guadagno). Comunicazione **costante anche nei periodi di down**, con **periodi strategici** pianificati su cui spingere.
+**Capacità target:** max **3 clienti in gestione** a prezzo alto (la gestione multicanale include la creazione di un **funnel multicanale**, non solo i contenuti); spingere la **content creation** (già una buona entrata) a prezzo più alto; rilanciare i **percorsi 1:1**, venduti pochi finora ("forse mi sono autosabotata").
 **Conversion action:** Prenotare la **call conoscitiva gratuita** su Calendly.
-**Current metrics:** ⚠️ DA CONFERMARE (n. clienti attivi, tasso di chiusura dalle call, ecc.).
+**Current metrics:** Fatturato ~2.000 €/mese (ora poco sotto). **Periodi di down: dicembre e agosto**, in cui tende a perdere clienti. ⚠️ Tasso di chiusura dalle call conoscitive: DA CONFERMARE.
 
 ## Paid Ads (optional)
 Non applicabile al momento — Anna non ha dichiarato di gestire ads a pagamento per sé. ⚠️ Aggiornare se/quando partono.
@@ -178,6 +186,9 @@ Non applicabile al momento — Anna non ha dichiarato di gestire ads a pagamento
 *Decisioni e lezioni testate. Più recenti in alto. Tenere ~20 voci attive.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
+| 2026-12-24 | Obiettivo 2027: alzare i prezzi su tutti i servizi e passare da ~2k a 5k/mese di fatturato, con max 3 clienti in gestione a prezzo alto | Dichiarato da Anna in intervista | pricing, offerta, goals | active |
+| 2026-12-24 | Periodi di down ricorrenti a dicembre e agosto con perdita di clienti → servono comunicazione costante e periodi strategici pianificati | Dichiarato da Anna in intervista | content-strategy, calendario, retention | active |
+| 2026-12-24 | I percorsi 1:1 sono stati "autosabotati" (venduti pochissimi): rivedere offerta e vendita del percorso, non solo il prezzo | Dichiarato da Anna in intervista | offerta, vendita | watch |
 | 2026-12-24 | Le clienti arrivano per passaparola e spesso scelgono Anna perché "brava e costa poco": il prezzo basso, non il valore, è oggi la leva principale → da ribaltare con i prezzi 2027 e un posizionamento sulle competenze trasversali | Dichiarato da Anna in intervista | posizionamento, pricing, copy | active |
 | 2026-12-24 | L'obiezione "costa troppo" arriva soprattutto da chi parte con poco budget: trattarla come segnale di cliente fuori target, non scontare il servizio | Dichiarato da Anna in intervista | vendita, pricing, anti-persona | active |
 | 2026-12-24 | Il percorso di affiancamento 1:1 è il servizio che vende meno; il forte sono gestione + content creation | Dichiarato da Anna in intervista | offerta, vendita, pricing | active |
@@ -185,5 +196,6 @@ Non applicabile al momento — Anna non ha dichiarato di gestire ads a pagamento
 
 ## Changelog
 *Più recenti in alto. Una riga per revisione: cosa è cambiato e perché.*
+- v3 (2026-12-24) — Completate Brand Values (5 valori veri con costo ed enforcement), Brand Voice (registro colloquiale, tu/lei, parole da evitare) e Goals (obiettivo 5k/mese, max 3 clienti gestione con funnel, periodi di down dic/ago). Gestione multicanale include funnel multicanale. Aggiunti 3 learning (obiettivo fatturato, stagionalità, autosabotaggio percorsi).
 - v2 (2026-12-24) — Completate Differentiation (perché scelgono: delega, passaparola, prezzo basso da ribaltare), Objections, Anti-persona (clienti tossiche/scope creep/senza budget), prezzo corso base ("Da 0 a contenuti", ~200€). Aggiunti 2 learning su posizionamento-prezzo.
 - v1 (2026-12-24) — Contesto iniziale da intervista (cosa vende, chi compra, prezzi 2027, concorrenti, differenziazione) arricchito con casi studio, recensioni e metodo "Marketing Verace" dal portfolio annafusco.com. Diverse sezioni marcate DA CONFERMARE.
