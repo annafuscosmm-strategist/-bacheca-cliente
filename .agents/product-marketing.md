@@ -183,7 +183,7 @@ Dalle recensioni emergono inoltre: capacità di capire la persona, qualità cost
 **Capacità:** Anna + **compagno** a supporto su copywriting e correzione contenuti (al momento non lavora → non è un costo ma capacità situazionale).
 **Regime fiscale:** forfettario, imposta sostitutiva dal 5% al **15%** nel 2027; INPS Gestione Separata ~26%; margine netto stimato ~68-72,5% → per 5k netti servono **~7.000–7.500 € fatturato/mese**. ⚠️ Coefficiente ATECO (67/78%) da confermare.
 **Costi mensili:** ~115 € (Claude ~100 € + CapCut 12 € + Canva ~2,4 €). Trasferte solo per content in loco, da prezzare a parte.
-**Prodotti scalabili:** diversi **mini-program già pronti e registrati** (da impacchettare/prezzare) — bucket di margine e arma anti-down.
+**Prodotti scalabili:** catalogo già pronto (micro 9–23 €, mini-programmi 37–122 €, Posillipo 247 €, + lead magnet gratuiti) — vedi `.agents/catalogo-prodotti.md`. Bucket di margine e arma anti-down.
 **Piano operativo 2027:** vedi `.agents/piano-marketing-2027.md`.
 ⚠️ Tasso di chiusura dalle call conoscitive: DA CONFERMARE.
 

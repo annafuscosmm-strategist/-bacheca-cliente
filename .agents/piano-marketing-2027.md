@@ -1,6 +1,6 @@
 # Piano Marketing 2027 — Anna Fusco
 
-**Versione:** v3
+**Versione:** v4
 **Data:** 2026-12-24
 **Obiettivo:** arrivare a **5.000 €/mese di GUADAGNO netto** (non di fatturato), con **meno clienti ma più margine**, e una pianificazione che copra i **periodi di down (luglio-agosto e dicembre)**.
 **Contesto di riferimento:** `.agents/product-marketing.md` (posizionamento, ICP, voce, prezzi).
@@ -128,7 +128,7 @@ Il floor da agenzia (250 €) è extra, non contato: cuscinetto.
 - Gestione multicanale (IG+FB+TikTok **+ funnel**): punta a **1.000–1.200 €/mese**, max 3 clienti premium.
 - Content creation (giornata reel in loco): **700–1.200 €** → lavora sulla **punta alta** e prezza la trasferta a parte. *La giornata in loco è un giorno intero + editing: è il servizio più time-heavy, quindi o lo paghi caro o ne fai poco.*
 - Percorso 6 mesi: **3.500 €**; crea il **3 mesi** come porta d'ingresso (mai venduto, vedi §6).
-- **Prodotto scalabile** = i **mini-program già registrati** (+ corso "Da 0 a contenuti" rivisto): è il quarto bucket, e il bello è che **esiste già**. Serve solo impacchettarlo, dargli un prezzo sensato e una pagina di vendita. Trattalo come **leva di margine e arma anti-down**, non come ripiego.
+- **Prodotto scalabile** = l'intero **catalogo già pronto** (vedi `.agents/catalogo-prodotti.md`): micro-prodotti 9–23 €, mini-programmi 37–122 €, Posillipo 247 €. È il quarto bucket e **esiste già**: serve solo impacchettarlo in una scala di valore con pagine di vendita. Trattalo come **leva di margine e arma anti-down**, non come ripiego.
 
 **Mosse di pricing:**
 - **Clienti esistenti al rinnovo:** reprezza, non svendere la fedeltà. Al cliente a 600 € presenti il nuovo valore (ora include il funnel multicanale), non ti scusi per il prezzo.
@@ -144,7 +144,7 @@ Il tuo canale #1 è il **passaparola**. Oggi è passivo. Rendilo un sistema:
 - **Richiesta referral esplicita:** a fine collaborazione (o a ogni risultato forte) chiedi: "conosci un'altra professionista a cui farebbe comodo?". Semplice, diretto, napoletano.
 - **Rendi i risultati condivisibili:** ogni caso studio con numeri (Uliano: 63 contatti in un mese; Guidone: reel a 159k; Manzin: 2,1 mln) diventa un post, una storia, una prova in vendita. Un asset, tanti ritorni.
 - **Il tuo profilo è la tua prova:** se vendi comunicazione, la tua comunicazione *è* il portfolio. 3-4 contenuti/settimana tuoi, costanti, anche nei down (vedi §7).
-- **Lista email tua:** ce l'hai ma **piccola** — hai fatto pulizia dopo aver cambiato nicchia negli anni. Ricostruirla è una delle mosse composte più importanti: una lista non dipende dall'algoritmo e ti salva proprio nei down (è lì che vendi lo strato scalabile). Usa un **lead magnet** semplice e in target (beauty/benessere) per far ripartire i contatti, e MailerLite che già conosci.
+- **Lista email tua:** ce l'hai ma **piccola** — hai fatto pulizia dopo aver cambiato nicchia negli anni. Ricostruirla è una delle mosse composte più importanti: una lista non dipende dall'algoritmo e ti salva proprio nei down (è lì che vendi lo strato scalabile). Hai già i **lead magnet gratuiti pronti** ("Multicanalità in 4 step", mini-corso lead gen; in arrivo la masterclass 10K + test): usali come porta d'ingresso in lista su MailerLite che già conosci.
 
 ### Il percorso 1:1 — risolvere l'"autosabotaggio"
 Hai venduto pochissimi percorsi e lo attribuisci a te. Ipotesi da verificare: offerta poco chiara, nessuna scadenza/urgenza, troppi pochi posti comunicati, o prezzo presentato senza ancoraggio al valore. Mosse:
@@ -166,7 +166,7 @@ Hai venduto pochissimi percorsi e lo attribuisci a te. Ipotesi da verificare: of
 - **Pre-vendi il down.**
   - **Giugno → "Pacchetto Estate":** content pre-pagato da consegnare prima delle ferie, così agosto è già fatturato; pre-prenoti le gestioni/percorsi che partono a settembre.
   - **Novembre → "Chiudi l'anno / riparti carica a gennaio":** pre-prenoti gli slot di gennaio 2028 e il primo percorso.
-- **Vendi scalabile durante il down.** Luglio-agosto e dicembre sono i mesi del **mini-program / corso**: è il momento in cui le persone sono disposte a comprare qualcosa di piccolo e autonomo, non un impegno di mesi. Questo è anche ciò che alza il *netto* (§4).
+- **Vendi scalabile durante il down.** Luglio-agosto e dicembre sono i mesi del **mini-program / corso**: è il momento in cui le persone comprano qualcosa di piccolo e autonomo, non un impegno di mesi. Prodotti da spingere (dal catalogo): **Cashflow Verace (37€), Content Verace (67€), BGU (120€), Ricomincio da 30 (122€), Posillipo (247€)**. Questo è anche ciò che alza il *netto* (§4).
 - **Banca il tuo contenuto in anticipo.** A giugno e novembre giri e monti i *tuoi* contenuti per il mese di stacco: resti presente senza lavorare, così a settembre e gennaio riparti con la pipeline calda.
 
 **Usa i down a tuo favore:** meno carico clienti = tempo per il *tuo* business — rifare il funnel, aggiornare i casi studio, costruire il prodotto scalabile, far crescere la lista email, preparare il repricing.
@@ -256,6 +256,7 @@ Owner: **A** = Anna · **C** = Compagno (copy + correzione).
 ---
 
 ## Changelog
+- v4 (2026-12-24) — Collegato il catalogo prodotti reale (`.agents/catalogo-prodotti.md`): bucket 4, down e lista email ora nominano prodotti e lead magnet specifici.
 - v3 (2026-12-24) — Margine calcolato (forfettario 15% + INPS ~26%, margine ~68-72,5% → target ~7.000–7.500 € fatturato); compagno = supporto non costo (situazionale); costi reali ~115 €/mese; mini-program già pronti → bucket 4 da impacchettare non costruire; aggiornati §4, §5, §8, §9, §11.
 - v2 (2026-12-24) — Revisione dopo chiarimenti: target = **5k di guadagno netto** (non fatturato) → §4 riscritta con formula margine e modello a 4 bucket (aggiunto strato scalabile); down = lato domanda → §7 riscritta (vendi scalabile durante, pre-vendi prima, niente forzature); lista email esiste ma piccola; calcolo margine come prima mossa dei 90 giorni; prezzi spinti verso l'alto della fascia.
 - v1 (2026-12-24) — Piano annuale iniziale: modello a 3 casseforti verso 5k/mese fatturato, taglio Doc Leone, repricing, calendario 2027 con 5 lanci, strategia anti-down, roadmap 90 giorni. Basato su intervista + `product-marketing.md` v3.
