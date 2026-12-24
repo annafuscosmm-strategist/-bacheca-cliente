@@ -1,6 +1,6 @@
 # Piano Marketing 2027 — Anna Fusco
 
-**Versione:** v4
+**Versione:** v5
 **Data:** 2026-12-24
 **Obiettivo:** arrivare a **5.000 €/mese di GUADAGNO netto** (non di fatturato), con **meno clienti ma più margine**, e una pianificazione che copra i **periodi di down (luglio-agosto e dicembre)**.
 **Contesto di riferimento:** `.agents/product-marketing.md` (posizionamento, ICP, voce, prezzi).
@@ -76,15 +76,15 @@ dove il margine netto è ciò che resta dopo **tasse + contributi** (nuovo regim
 Nel forfettario tasse e contributi si pagano sul *reddito imponibile* = fatturato × **coefficiente di redditività** (dipende dal codice ATECO):
 | Coefficiente ATECO | Prelievo (imposta 15% + INPS ~26%) | Margine netto | Fatturato per 5k netti |
 |---|---|---|---|
-| 78% (servizi professionali) | ~32% | ~68% | **~7.500 €/mese** |
-| 67% (altre attività) | ~27,5% | ~72,5% | **~7.050 €/mese** |
+| **78% ← ATECO 731101** (servizi professionali) | ~32% | **~68%** | **~7.500 €/mese** ✅ |
+| 67% (altre attività) | ~27,5% | ~72,5% | ~7.050 €/mese |
 
 Costi operativi reali bassissimi: Claude ~100 € + CapCut 12 € + Canva ~2,4 € = **~115 €/mese** (nel forfettario non si deducono, ma restano cassa che esce). Le **trasferte** diventano solo quelle dei clienti content che scelgono le riprese in loco → vanno **prezzate a parte** nel servizio, non sono un costo fisso tuo.
 
-> ⚠️ Unica variabile rimasta: il tuo **coefficiente ATECO** (67% o 78%). Dimmi il codice e fisso il numero esatto. In ogni caso il target è **~7.000–7.500 € di fatturato/mese**.
+> ✅ **Bloccato:** ATECO **731101** (ideazione campagne pubblicitarie) → coefficiente **78%** → margine **~68%** → target **~7.500 € di fatturato/mese** per 5k netti.
 > 💡 Disciplina di cassa: accantona **~30-32% di ogni incasso** per tasse + INPS. Il "guadagno" è ciò che resta dopo — non spenderlo prima.
 
-**Il modello a poche caselle premium + scalabile** (esempio a margine 65%, target ~7.700 € fatturato):
+**Il modello a poche caselle premium + scalabile** (a margine ~68%, target ~7.500 € fatturato):
 | Cassaforte | Composizione | €/mese |
 |------------|--------------|--------|
 | 1. Gestione premium | 3 clienti × 1.200 € | 3.600 |
@@ -110,13 +110,13 @@ Il floor da agenzia (250 €) è extra, non contato: cuscinetto.
 6. **Tieni 1 percorso sempre attivo** (bucket 3), con l'offerta rivista (§6).
 7. **Impacchetta e prezza i mini-program già pronti** (bucket 4): sono già registrati, quindi è lavoro di *packaging e vendita*, non di produzione. Vendili tutto l'anno e spingili nei down.
 
-**Ramp onesto (verso ~7.700 € fatturato / ~5k netti):**
+**Ramp onesto (verso ~7.500 € fatturato / ~5k netti):**
 | Periodo | Mosse | Run-rate fatturato obiettivo |
 |---------|-------|--------------------|
 | Q1 (gen–mar) | Calcolo margine, taglio Leone, repricing cliente, casi studio, lancio Giornata Content | ~3.500–4.500 € |
 | Q2 (apr–giu) | 3° cliente premium, 1° percorso, prodotto scalabile pronto, pre-vendita estate | ~5.500–6.500 € |
 | Q3 (lug–set) | Agosto difeso da pre-venduto + scalabile; grande spinta a settembre verso regime | ~7.000–7.700 € |
-| Q4 (ott–dic) | Tieni il regime; novembre pre-vende dicembre | **~7.700 € ≈ 5k netti** |
+| Q4 (ott–dic) | Tieni il regime; novembre pre-vende dicembre | **~7.500 € ≈ 5k netti** |
 
 > Nota realistica: il regime "~7.700 € fatturato / 5k netti" si raggiunge **entro fine anno**, non a gennaio. Con la rampa e i due periodi di down, il 2027 vale meno di 7.700 × 12. L'obiettivo vero è *chiudere il 2027 a regime stabile*, così il 2028 parte già pieno. Il numero esatto si blocca appena calcoli il margine.
 
@@ -248,7 +248,7 @@ Owner: **A** = Anna · **C** = Compagno (copy + correzione).
 - ✅ **Mini-program già pronti e registrati** → bucket 4 è deploy, non build.
 
 **Ancora da confermare (⚠️ alto impatto):**
-1. **Coefficiente ATECO** (67% o 78%) — ultima variabile per fissare il target esatto di fatturato (§4).
+1. ✅ **Risolto** — ATECO **731101** → coefficiente 78% → margine ~68% → target **~7.500 €/mese**.
 2. **Valore mensile di Assofram** — per completare la matematica del bucket content.
 3. **Ore/settimana per il tuo marketing** — quanto tempo *tuo* al netto dei clienti? Dimensiona la cadenza contenuti.
 4. **Causa dell'"autosabotaggio" percorsi** — offerta? scadenza? posti? presentazione del prezzo?
@@ -256,6 +256,7 @@ Owner: **A** = Anna · **C** = Compagno (copy + correzione).
 ---
 
 ## Changelog
+- v5 (2026-12-24) — ATECO 731101 confermato → coefficiente 78% → margine ~68% → target bloccato a ~7.500 €/mese. Aggiornati §4, ramp, decisioni aperte. Gli step dettagliati mese per mese vivono nell'artifact planner.
 - v4 (2026-12-24) — Collegato il catalogo prodotti reale (`.agents/catalogo-prodotti.md`): bucket 4, down e lista email ora nominano prodotti e lead magnet specifici.
 - v3 (2026-12-24) — Margine calcolato (forfettario 15% + INPS ~26%, margine ~68-72,5% → target ~7.000–7.500 € fatturato); compagno = supporto non costo (situazionale); costi reali ~115 €/mese; mini-program già pronti → bucket 4 da impacchettare non costruire; aggiornati §4, §5, §8, §9, §11.
 - v2 (2026-12-24) — Revisione dopo chiarimenti: target = **5k di guadagno netto** (non fatturato) → §4 riscritta con formula margine e modello a 4 bucket (aggiunto strato scalabile); down = lato domanda → §7 riscritta (vendi scalabile durante, pre-vendi prima, niente forzature); lista email esiste ma piccola; calcolo margine come prima mossa dei 90 giorni; prezzi spinti verso l'alto della fascia.
