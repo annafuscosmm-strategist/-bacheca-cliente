@@ -1,6 +1,6 @@
 # Piano Marketing 2027 — Anna Fusco
 
-**Versione:** v5
+**Versione:** v6
 **Data:** 2026-12-24
 **Obiettivo:** arrivare a **5.000 €/mese di GUADAGNO netto** (non di fatturato), con **meno clienti ma più margine**, e una pianificazione che copra i **periodi di down (luglio-agosto e dicembre)**.
 **Contesto di riferimento:** `.agents/product-marketing.md` (posizionamento, ICP, voce, prezzi).
@@ -87,11 +87,13 @@ Costi operativi reali bassissimi: Claude ~100 € + CapCut 12 € + Canva ~2,4 �
 **Il modello a poche caselle premium + scalabile** (a margine ~68%, target ~7.500 € fatturato):
 | Cassaforte | Composizione | €/mese |
 |------------|--------------|--------|
-| 1. Gestione premium | 3 clienti × 1.200 € | 3.600 |
+| 1. Gestione premium | 1 fedeltà 800 € + 2 × 1.200 € | 3.200 |
 | 2. Content | 2 sessioni × 1.100 € (punta alta) | 2.200 |
 | 3. Percorso (semestrale) | 1 attivo × 3.500 € ÷ 6 | ~580 |
 | 4. Scalabile (mini-program **già pronti**) | media mensile, concentrata nei down | ~800–1.300 |
-| **Totale** | | **~7.200–7.700** → **~4.900–5.400 netti** (a margine 68–72,5%) |
+| **Totale** | | **~6.800–7.300** → **~4.650–4.950 netti** (a margine ~68%) |
+
+> 💡 **Prezzo fedeltà sul cliente storico:** al rinnovo di marzo passa da 600 a **800 €** (non 1.000-1.200) per non perderlo — è comunque +33% e lui percepisce uno sconto rispetto al listino nuovo. Costo: un **gap di ~400-700 €** verso i 5k netti, da colmare spingendo lo **scalabile** o con un **4° cliente gestione** a listino pieno. I nuovi clienti entrano sempre a 1.000-1.200 €.
 
 Il floor da agenzia (250 €) è extra, non contato: cuscinetto.
 
@@ -103,9 +105,9 @@ Il floor da agenzia (250 €) è extra, non contato: cuscinetto.
 
 **Il ponte, passo per passo:**
 1. **Taglia Doc Leone** (−350 €, +4-8 giornate/mese libere). È la mossa che finanzia tutto: quelle giornate valgono 700–1.200 € l'una come content, e sono le ore che ti servono per lo strato scalabile.
-2. **Reprezza il cliente a 600 €** al rinnovo di marzo → 1.000–1.200 € (ora include il funnel multicanale).
+2. **Reprezza il cliente a 600 €** al rinnovo di marzo → **800 € (prezzo fedeltà)** per non perderlo (+33%, inquadrato come sconto sul listino nuovo da 1.000-1.200 €). I nuovi entrano a listino pieno.
 3. **Mantieni il PM a 250 €** come base stabile a basso sforzo.
-4. **Porta la gestione a 3 clienti premium** (bucket 1 → ~3.600 €).
+4. **Porta la gestione a 3 clienti premium** (bucket 1 → ~3.200 € col fedeltà a 800, o ~3.600 € con un 4° a listino pieno).
 5. **Vendi poche sessioni content ben pagate** (bucket 2), non tante a prezzo medio.
 6. **Tieni 1 percorso sempre attivo** (bucket 3), con l'offerta rivista (§6).
 7. **Impacchetta e prezza i mini-program già pronti** (bucket 4): sono già registrati, quindi è lavoro di *packaging e vendita*, non di produzione. Vendili tutto l'anno e spingili nei down.
@@ -256,6 +258,7 @@ Owner: **A** = Anna · **C** = Compagno (copy + correzione).
 ---
 
 ## Changelog
+- v6 (2026-12-24) — Cliente storico: prezzo fedeltà 800 € (da 600) al rinnovo di marzo invece di 1.000-1.200, per non perderlo. Bucket gestione a 3.200 €, totale ~6.800-7.300 € / ~4.650-4.950 netti, con gap ~400-700 € da recuperare su scalabile o 4° cliente. Aggiornato anche l'artifact (casseforti + step di marzo).
 - v5 (2026-12-24) — ATECO 731101 confermato → coefficiente 78% → margine ~68% → target bloccato a ~7.500 €/mese. Aggiornati §4, ramp, decisioni aperte. Gli step dettagliati mese per mese vivono nell'artifact planner.
 - v4 (2026-12-24) — Collegato il catalogo prodotti reale (`.agents/catalogo-prodotti.md`): bucket 4, down e lista email ora nominano prodotti e lead magnet specifici.
 - v3 (2026-12-24) — Margine calcolato (forfettario 15% + INPS ~26%, margine ~68-72,5% → target ~7.000–7.500 € fatturato); compagno = supporto non costo (situazionale); costi reali ~115 €/mese; mini-program già pronti → bucket 4 da impacchettare non costruire; aggiornati §4, §5, §8, §9, §11.
