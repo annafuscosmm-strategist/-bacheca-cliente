@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v6
+**Document version:** v7
 **Last updated:** 2026-12-24
 
 > Nota: le sezioni contrassegnate con **⚠️ DA CONFERMARE** sono state dedotte dal portfolio
@@ -21,7 +21,7 @@
 | Content creation (giornata reel) | 700 – 1.200 € | variabile in base alle trasferte; 20–30 reel girati in loco, editati e consegnati |
 | Percorso one to one 6 mesi | 3.500 € | il servizio **meno** venduto |
 | Percorso one to one 3 mesi | — | mai venduto finora |
-| Corso base "Da 0 a contenuti" | ~200 € | per chi è agli inizi; venduto poco, non è una fonte di reddito; prezzo cambiato più volte — **da rivedere** |
+| Corso "Da 0 a contenuti" (= **Posillipo**) | 247 € | corso base completo; venduto poco finora; vedi catalogo prodotti per l'intera scala scalabile |
 
 **Brand / contatti:** Napoli · sul campo dal 2020 · email annafusco.smm@gmail.com · IG @annafusco_strategist · FB AnnaFuscostrategist · TikTok @annafusco_strategist · annafusco.com
 
@@ -204,6 +204,7 @@ Non applicabile al momento — Anna non ha dichiarato di gestire ads a pagamento
 
 ## Changelog
 *Più recenti in alto. Una riga per revisione: cosa è cambiato e perché.*
+- v7 (2026-12-24) — Riconciliato il corso "Da 0 a contenuti" = Posillipo (247 €); aggiunta descrizione Gemini Lab (foto AI) nel catalogo. ATECO ancora da recuperare (visura/fattura).
 - v6 (2026-12-24) — Aggiunti regime forfettario (5%→15%, margine ~68-72,5%, target ~7-7,5k fatturato), costi reali (~115 €/mese), compagno non è un costo, mini-program già pronti.
 - v5 (2026-12-24) — Corretto l'obiettivo: 5k/mese di **guadagno netto** (non fatturato), meno clienti più margine. Down = lato domanda (lug-ago + dic, si vendono solo mini-program). Aggiunta lista email (piccola, post cambio nicchia). Aggiornati 2 learning.
 - v4 (2026-12-24) — Aggiunti clienti/incarichi attuali (gestione 600€ da reprezzare, Doc Leone da eliminare, PM 250€, Assofram), capacità (compagno su copy), e link al nuovo Piano Marketing 2027.

@@ -1,6 +1,6 @@
 # Catalogo prodotti & Scala di valore — Anna Fusco
 
-**Versione:** v1
+**Versione:** v2
 **Data:** 2026-12-24
 **A cosa serve:** listino unico dei prodotti scalabili (bucket 4 del `piano-marketing-2027.md`) + scala di valore per sequenziarli. Questi prodotti sono il motore di margine e l'arma anti-down (lug-ago, dic), e i gratuiti alimentano la lista email.
 
@@ -21,7 +21,7 @@
 |----------|--------|---------------|
 | **Magic File** | 9 € | Excel per fare chiarezza sul business (offerte, target, comunicazione, tono di voce); si carica su qualsiasi AI per educarla sul proprio business |
 | **Checklist sui lanci** | 22 € | Checklist operativa per i lanci |
-| **Gemini Lab** | 23 € | ⚠️ descrizione mancante — da aggiungere |
+| **Gemini Lab** | 23 € | Mini-corso per imparare a creare foto con l'AI |
 
 ### 📦 Mini-programmi e corsi — cuore del bucket scalabile
 | Prodotto | Prezzo | Cosa contiene | CTA |
@@ -35,7 +35,7 @@
 ### 💎 Premium prodotto
 | Prodotto | Prezzo | Cosa contiene |
 |----------|--------|---------------|
-| **Posillipo** | 247 € | ⚠️ descrizione mancante — da aggiungere |
+| **Posillipo** | 247 € | Corso "Da 0 a contenuti" — il corso base completo (è lo stesso prodotto prima citato come "corso base ~200 €", ora prezzato 247 €) |
 
 ### 🛠️ Servizi (dal `product-marketing.md`) — il top della scala
 | Servizio | Prezzo 2027 |
@@ -86,4 +86,5 @@ I prodotti non sono casuali: si raggruppano in 3 temi, e ognuno dovrebbe sfociar
 ---
 
 ## Changelog
+- v2 (2026-12-24) — Aggiunte descrizioni: Gemini Lab = mini-corso foto con AI; Posillipo = corso "Da 0 a contenuti" (riconciliato con il "corso base" prima a ~200 €, ora 247 €).
 - v1 (2026-12-24) — Listino iniziale da elenco di Anna: lead magnet, micro-prodotti, mini-programmi, Posillipo, servizi; scala di valore e 3 binari tematici; ruolo anti-down. Mancano descrizioni di Gemini Lab e Posillipo.
