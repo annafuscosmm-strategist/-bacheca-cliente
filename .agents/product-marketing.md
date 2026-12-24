@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v4
+**Document version:** v5
 **Last updated:** 2026-12-24
 
 > Nota: le sezioni contrassegnate con **⚠️ DA CONFERMARE** sono state dedotte dal portfolio
@@ -174,10 +174,11 @@ Dalle recensioni emergono inoltre: capacità di capire la persona, qualità cost
 | Affidabile, qualità costante | recensioni Di Febo, Colombo |
 
 ## Goals
-**Business goal (2027):** Darsi valore = **alzare i prezzi** su tutti i servizi (gestione, content, percorsi) e arrivare ad almeno **5.000 € di fatturato/mese** (oggi ~2.000–2.200 €, a volte sotto; è fatturato lordo, non guadagno). Comunicazione **costante anche nei periodi di down**, con **periodi strategici** pianificati su cui spingere.
+**Business goal (2027):** Darsi valore = **alzare i prezzi** e arrivare a **5.000 €/mese di GUADAGNO netto** (non di fatturato), con **meno clienti ma più margine**. Oggi ~2.000 €/mese di fatturato lordo. Comunicazione **costante anche nei periodi di down**, con **periodi strategici** pianificati su cui spingere.
 **Capacità target:** max **3 clienti in gestione** a prezzo alto (la gestione multicanale include la creazione di un **funnel multicanale**, non solo i contenuti); spingere la **content creation** (già una buona entrata) a prezzo più alto; rilanciare i **percorsi 1:1**, venduti pochi finora ("forse mi sono autosabotata").
 **Conversion action:** Prenotare la **call conoscitiva gratuita** su Calendly.
-**Current metrics:** Fatturato ~2.000 €/mese (ora poco sotto; lordo, non guadagno). **Periodi di down: dicembre e agosto**, in cui tende a perdere clienti.
+**Current metrics:** Fatturato ~2.000 €/mese (ora poco sotto; lordo, non guadagno). **Periodi di down: luglio-agosto e dicembre** — è la **domanda a mancare** (le persone non iniziano gestioni/percorsi in quei mesi; si vendono solo mini-program). Anna non vuole forzare la vendita ("fumo negli occhi").
+**Lista email:** esiste ma **piccola** — pulizia dopo cambio nicchia negli anni; da far crescere (usa MailerLite).
 **Clienti/incarichi attuali (dic 2026):** 1 gestione social a 600 €/mese (rinnova a marzo → da reprezzare); Doc Leone gestione conto terzi 350 €/mese (**da eliminare**: 3-4 giornate in sede/mese, troppo lavoro operativo per il margine); agenzia come project manager 250 €/mese (floor stabile); Assofram content creation (dal nov. 2026, importo ⚠️ da confermare).
 **Capacità:** Anna + **compagno** a supporto su copywriting e correzione contenuti.
 **Piano operativo 2027:** vedi `.agents/piano-marketing-2027.md`.
@@ -190,8 +191,8 @@ Non applicabile al momento — Anna non ha dichiarato di gestire ads a pagamento
 *Decisioni e lezioni testate. Più recenti in alto. Tenere ~20 voci attive.*
 | Date | Learning | Evidence | Applies to | Status |
 |------|----------|----------|------------|--------|
-| 2026-12-24 | Obiettivo 2027: alzare i prezzi su tutti i servizi e passare da ~2k a 5k/mese di fatturato, con max 3 clienti in gestione a prezzo alto | Dichiarato da Anna in intervista | pricing, offerta, goals | active |
-| 2026-12-24 | Periodi di down ricorrenti a dicembre e agosto con perdita di clienti → servono comunicazione costante e periodi strategici pianificati | Dichiarato da Anna in intervista | content-strategy, calendario, retention | active |
+| 2026-12-24 | Obiettivo 2027: 5k/mese di **guadagno netto** (non fatturato), con meno clienti ma più margine → prezzi verso l'alto della fascia + strato scalabile | Dichiarato da Anna in intervista | pricing, offerta, goals | active |
+| 2026-12-24 | Down (lug-ago, dic) = la domanda manca: non si vendono gestioni/percorsi, solo mini-program → pre-vendere prima, vendere scalabile durante, mai forzare | Dichiarato da Anna in intervista | content-strategy, calendario, offerta, pricing | active |
 | 2026-12-24 | I percorsi 1:1 sono stati "autosabotati" (venduti pochissimi): rivedere offerta e vendita del percorso, non solo il prezzo | Dichiarato da Anna in intervista | offerta, vendita | watch |
 | 2026-12-24 | Le clienti arrivano per passaparola e spesso scelgono Anna perché "brava e costa poco": il prezzo basso, non il valore, è oggi la leva principale → da ribaltare con i prezzi 2027 e un posizionamento sulle competenze trasversali | Dichiarato da Anna in intervista | posizionamento, pricing, copy | active |
 | 2026-12-24 | L'obiezione "costa troppo" arriva soprattutto da chi parte con poco budget: trattarla come segnale di cliente fuori target, non scontare il servizio | Dichiarato da Anna in intervista | vendita, pricing, anti-persona | active |
@@ -200,6 +201,7 @@ Non applicabile al momento — Anna non ha dichiarato di gestire ads a pagamento
 
 ## Changelog
 *Più recenti in alto. Una riga per revisione: cosa è cambiato e perché.*
+- v5 (2026-12-24) — Corretto l'obiettivo: 5k/mese di **guadagno netto** (non fatturato), meno clienti più margine. Down = lato domanda (lug-ago + dic, si vendono solo mini-program). Aggiunta lista email (piccola, post cambio nicchia). Aggiornati 2 learning.
 - v4 (2026-12-24) — Aggiunti clienti/incarichi attuali (gestione 600€ da reprezzare, Doc Leone da eliminare, PM 250€, Assofram), capacità (compagno su copy), e link al nuovo Piano Marketing 2027.
 - v3 (2026-12-24) — Completate Brand Values (5 valori veri con costo ed enforcement), Brand Voice (registro colloquiale, tu/lei, parole da evitare) e Goals (obiettivo 5k/mese, max 3 clienti gestione con funnel, periodi di down dic/ago). Gestione multicanale include funnel multicanale. Aggiunti 3 learning (obiettivo fatturato, stagionalità, autosabotaggio percorsi).
 - v2 (2026-12-24) — Completate Differentiation (perché scelgono: delega, passaparola, prezzo basso da ribaltare), Objections, Anti-persona (clienti tossiche/scope creep/senza budget), prezzo corso base ("Da 0 a contenuti", ~200€). Aggiunti 2 learning su posizionamento-prezzo.
