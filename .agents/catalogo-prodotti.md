@@ -1,6 +1,6 @@
 # Catalogo prodotti & Scala di valore — Anna Fusco
 
-**Versione:** v2
+**Versione:** v3
 **Data:** 2026-12-24
 **A cosa serve:** listino unico dei prodotti scalabili (bucket 4 del `piano-marketing-2027.md`) + scala di valore per sequenziarli. Questi prodotti sono il motore di margine e l'arma anti-down (lug-ago, dic), e i gratuiti alimentano la lista email.
 
@@ -81,10 +81,11 @@ I prodotti non sono casuali: si raggruppano in 3 temi, e ognuno dovrebbe sfociar
 - **Leva di margine:** venduti una volta, consegnati a molti → alzano il *netto* senza aggiungere clienti né giornate.
 - **Scalda i servizi:** chi compra un mini-program entra nel tuo mondo e diventa lead caldo per gestione/percorso (vedi i 3 binari).
 
-> ⚠️ Nota di igiene del listino: i prezzi 98 / 120 / 122 € sono molto vicini tra loro (Corso MailerLite, BGU, Ricomincio). Vanno differenziati bene per tema/promessa, o la cliente non capisce quale scegliere. Decisione aperta.
+> ✅ **Decisione (Anna):** la scala prezzi si lascia così. I mini-program **non** si vendono come listino navigabile, ma **singolarmente e in momenti specifici** (un prodotto alla volta, con la sua promessa e il suo lancio). Quindi la vicinanza dei prezzi 98/120/122 € non è un problema: la cliente non li confronta mai fianco a fianco.
 
 ---
 
 ## Changelog
+- v3 (2026-12-24) — Decisione: scala prezzi lasciata invariata; i mini-program si vendono singolarmente e in momenti specifici, non come listino navigabile → chiusa la "decisione aperta" sulla vicinanza dei prezzi.
 - v2 (2026-12-24) — Aggiunte descrizioni: Gemini Lab = mini-corso foto con AI; Posillipo = corso "Da 0 a contenuti" (riconciliato con il "corso base" prima a ~200 €, ora 247 €).
 - v1 (2026-12-24) — Listino iniziale da elenco di Anna: lead magnet, micro-prodotti, mini-programmi, Posillipo, servizi; scala di valore e 3 binari tematici; ruolo anti-down. Mancano descrizioni di Gemini Lab e Posillipo.
