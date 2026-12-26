@@ -1,7 +1,7 @@
 # Piano Marketing 2027 — Anna Fusco
 
-**Versione:** v6
-**Data:** 2026-12-24
+**Versione:** v7
+**Data:** 2026-12-26
 **Obiettivo:** arrivare a **5.000 €/mese di GUADAGNO netto** (non di fatturato), con **meno clienti ma più margine**, e una pianificazione che copra i **periodi di down (luglio-agosto e dicembre)**.
 **Contesto di riferimento:** `.agents/product-marketing.md` (posizionamento, ICP, voce, prezzi).
 
@@ -148,6 +148,18 @@ Il tuo canale #1 è il **passaparola**. Oggi è passivo. Rendilo un sistema:
 - **Il tuo profilo è la tua prova:** se vendi comunicazione, la tua comunicazione *è* il portfolio. 3-4 contenuti/settimana tuoi, costanti, anche nei down (vedi §7).
 - **Lista email tua:** ce l'hai ma **piccola** — hai fatto pulizia dopo aver cambiato nicchia negli anni. Ricostruirla è una delle mosse composte più importanti: una lista non dipende dall'algoritmo e ti salva proprio nei down (è lì che vendi lo strato scalabile). Hai già i **lead magnet gratuiti pronti** ("Multicanalità in 4 step", mini-corso lead gen; in arrivo la masterclass 10K + test): usali come porta d'ingresso in lista su MailerLite che già conosci.
 
+### Il funnel di acquisizione (lead magnet → gestione) — il motore
+Un unico funnel riempie le casseforti, usato sia per far crescere la lista sia per vendere la gestione. **Attiri → Catturi → Converti:**
+- **Attiri:** 3-4 contenuti/sett + casi studio, parlando a chi è *sommersa e vuole delegare* (non al fai-da-te).
+- **Catturi:** la masterclass gratuita "Multicanalità in 4 step" porta i contatti in lista (MailerLite).
+- **Converti:** nurture email → **call** → il posto (gestione / content / percorso).
+
+**La leva = solo 3 posti gestione.** Nel 2027 segui **max 3 attività**: è una scarsità *vera* → lista d'attesa, prezzo pieno (mai sconti), diritto di **scegliere** i clienti. Apri i posti a **gennaio** (rientro) e li riapri a **settembre**.
+
+**Il lead magnet, reinquadrato.** "Multicanalità in 4 step" oggi rischia di attirare chi vuole fare da sé (= anti-cliente a basso budget). Riframe: da *tutorial* a *dietro le quinte del metodo che applico ai clienti* → mostra quanto lavoro c'è (delegare diventa ovvio), aggancia chi **non ha tempo**, e chiude con "te lo costruisco io — 3 posti", non "ora provaci". ⚠️ **Da fare:** recuperare il contenuto attuale dei 4 step per riscriverla.
+
+**Ritmo contenuti (ciclo di 4 settimane):** Sett1 problema + annuncio posti · Sett2 prova (casi studio) · Sett3 valore (masterclass → lista) · Sett4 scarsità ("restano X posti") → call.
+
 ### Il percorso 1:1 — risolvere l'"autosabotaggio"
 Hai venduto pochissimi percorsi e lo attribuisci a te. Ipotesi da verificare: offerta poco chiara, nessuna scadenza/urgenza, troppi pochi posti comunicati, o prezzo presentato senza ancoraggio al valore. Mosse:
 - Crea il **3 mesi come porta d'ingresso** (mai venduto) e il 6 mesi come premium.
@@ -179,9 +191,9 @@ Hai venduto pochissimi percorsi e lo attribuisci a te. Ipotesi da verificare: of
 
 | Mese | Focus | Lancio / mossa chiave |
 |------|-------|-----------------------|
-| **Gen** | Reset | Handoff Doc Leone; pubblica casi studio 2026; prepara listino |
+| **Gen** | Reset + 3 posti | Handoff Doc Leone; casi studio 2026; listino; **apri i 3 posti gestione** (annuncio + lead magnet → call) |
 | **Feb** | Content | 🚀 **Lancio #1 — "Giornata Content"** (pacchetto premium, 2 slot/mese) |
-| **Mar** | Repricing + acquisizione | Reprezza cliente 600→900 al rinnovo; spinta nuovo anno |
+| **Mar** | Repricing + acquisizione | Cliente storico 600→**800 (fedeltà)** al rinnovo; nuovi a listino pieno; spinta nuovo anno |
 | **Apr** | Percorso | 🚀 **Lancio #2 — Percorso 1:1 rivisto** (3 e 6 mesi, posti limitati) |
 | **Mag** | Gestione + prodotto | Chiudi il 3° cliente premium; **impacchetta e metti in vendita i mini-program già pronti** (pagina + prezzo) |
 | **Giu** | Pre-estate | 🚀 **Lancio #3 — "Pacchetto Estate"** (pre-vende lug-ago); **banca** i tuoi contenuti per lug-ago |
@@ -258,6 +270,7 @@ Owner: **A** = Anna · **C** = Compagno (copy + correzione).
 ---
 
 ## Changelog
+- v7 (2026-12-26) — §6 potenziata: funnel di acquisizione esplicito (attiri→catturi→converti), leva "solo 3 posti gestione", lead magnet reinquadrato (da tutorial a dietro-le-quinte → delega), ritmo contenuti a 4 settimane. Gennaio = fondamenta + apertura 3 posti. Decisione prezzi mini-program: lasciati, venduti singolarmente (vedi catalogo v3). Artifact: aggiunte sezione "motore di acquisizione" e traiettoria di fatturato mensile.
 - v6 (2026-12-24) — Cliente storico: prezzo fedeltà 800 € (da 600) al rinnovo di marzo invece di 1.000-1.200, per non perderlo. Bucket gestione a 3.200 €, totale ~6.800-7.300 € / ~4.650-4.950 netti, con gap ~400-700 € da recuperare su scalabile o 4° cliente. Aggiornato anche l'artifact (casseforti + step di marzo).
 - v5 (2026-12-24) — ATECO 731101 confermato → coefficiente 78% → margine ~68% → target bloccato a ~7.500 €/mese. Aggiornati §4, ramp, decisioni aperte. Gli step dettagliati mese per mese vivono nell'artifact planner.
 - v4 (2026-12-24) — Collegato il catalogo prodotti reale (`.agents/catalogo-prodotti.md`): bucket 4, down e lista email ora nominano prodotti e lead magnet specifici.
